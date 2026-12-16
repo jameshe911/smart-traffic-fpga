@@ -1,0 +1,47 @@
+{
+  "started": "2026-12-03T16:10:00.1948469+08:00",
+  "status": "programmed_pending_physical_observation_and_clock_calibration",
+  "purpose": "Traffic system hardware bring-up, provisional 6MHz on PIN55",
+  "steps": [
+    {
+      "name": "compile",
+      "executable": "E:/quartus/bin/quartus_sh.exe",
+      "arguments": [
+        "--flow",
+        "compile",
+        "traffic_board"
+      ],
+      "cwd": "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga\\board_live",
+      "started": "2026-12-03T16:10:00.2563768+08:00",
+      "exit_code": 0,
+      "finished": "2026-12-03T16:10:12.5285627+08:00"
+    },
+    {
+      "name": "jtagconfig",
+      "executable": "E:/quartus/bin/jtagconfig.exe",
+      "arguments": [],
+      "cwd": "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga\\board_live",
+      "started": "2026-12-03T16:10:12.6198975+08:00",
+      "exit_code": 0,
+      "finished": "2026-12-03T16:10:13.2133704+08:00"
+    },
+    {
+      "name": "program",
+      "executable": "E:/quartus/bin/quartus_pgm.exe",
+      "arguments": [
+        "-c",
+        "USB-Blaster",
+        "-m",
+        "JTAG",
+        "-o",
+        "p;build/traffic_board.sof"
+      ],
+      "cwd": "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga\\board_live",
+      "started": "2026-12-03T16:10:13.2151584+08:00",
+      "exit_code": 0,
+      "finished": "2026-12-03T16:10:14.7133673+08:00"
+    }
+  ],
+  "reviewed_pin_count": 49,
+  "finished": "2026-12-03T16:10:14.7159471+08:00"
+}

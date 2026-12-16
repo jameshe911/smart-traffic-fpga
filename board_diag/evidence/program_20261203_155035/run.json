@@ -1,0 +1,34 @@
+{
+  "started": "2026-12-03T15:50:35.8271145+08:00",
+  "purpose": "JTAG SRAM LED diagnostic",
+  "status": "programmed_pending_user_observation",
+  "steps": [
+    {
+      "name": "jtagconfig",
+      "executable": "E:/quartus/bin/jtagconfig.exe",
+      "arguments": [],
+      "cwd": "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga\\board_diag",
+      "started": "2026-12-03T15:50:35.9032223+08:00",
+      "exit_code": 0,
+      "finished": "2026-12-03T15:50:36.4904140+08:00"
+    },
+    {
+      "name": "program",
+      "executable": "E:/quartus/bin/quartus_pgm.exe",
+      "arguments": [
+        "-c",
+        "USB-Blaster",
+        "-m",
+        "JTAG",
+        "-o",
+        "p;build/board_diag.sof"
+      ],
+      "cwd": "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga\\board_diag",
+      "started": "2026-12-03T15:50:36.4958035+08:00",
+      "exit_code": 0,
+      "finished": "2026-12-03T15:50:38.0439743+08:00"
+    }
+  ],
+  "observation": "Pending user LED observations",
+  "finished": "2026-12-03T15:50:38.0478654+08:00"
+}

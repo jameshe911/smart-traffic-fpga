@@ -1,0 +1,188 @@
+ -- Copyright (C) 1991-2009 Altera Corporation
+ -- Your use of Altera Corporation's design tools, logic functions 
+ -- and other software and tools, and its AMPP partner logic 
+ -- functions, and any output files from any of the foregoing 
+ -- (including device programming or simulation files), and any 
+ -- associated documentation or information are expressly subject 
+ -- to the terms and conditions of the Altera Program License 
+ -- Subscription Agreement, Altera MegaCore Function License 
+ -- Agreement, or other applicable license agreement, including, 
+ -- without limitation, that your use is for the sole purpose of 
+ -- programming logic devices manufactured by Altera and sold by 
+ -- Altera or its authorized distributors.  Please refer to the 
+ -- applicable agreement for further details.
+ -- 
+ -- This is a Quartus II output file. It is for reporting purposes only, and is
+ -- not intended for use as a Quartus II input file. This file cannot be used
+ -- to make Quartus II pin assignments - for instructions on how to make pin
+ -- assignments, please see Quartus II help.
+ ------------------------------------------------------------------------------
+
+
+
+ ------------------------------------------------------------------------------
+ -- NC         : No Connect. This pin has no internal connection to the device.
+ -- VCC_INT    : Dedicated power pin, which MUST be connected to VCC  (5.0V).
+ -- VCC_IO     : Dedicated power pin, which MUST be connected to VCC  (Refer to
+ --              the table below for voltage).
+ -- GND        : Dedicated ground pin, which MUST be connected to GND.
+ -- GND+       : Unused input. This pin should be connected to GND. It may also
+ --              be connected  to a  valid signal  on the board  (low, high, or
+ --              toggling)  if that signal is required for a different revision
+ --              of the design.
+ -- GND*       : Unused  I/O  pin.   This pin can either be left unconnected or
+ --              connected to GND.  Connecting this pin to GND will improve the
+ --              device's immunity to noise.
+ ------------------------------------------------------------------------------
+
+
+File Generation Date & Time: Thu Dec 03 15:04:08 2026
+Quartus II Version 9.0 Build 132 02/25/2009 SJ Full Version
+CHIP  "traffic_core"  ASSIGNED TO AN: EPF10K20TC144-3
+
+Pin Name/Usage               : Location  : Dir.   : I/O Standard      : Voltage : I/O Bank  : User Assignment
+-------------------------------------------------------------------------------------------------------------
+TCK                          : 1         : input  :                   :         :           :                
+CONF_DONE                    : 2         : bidir  :                   :         :           :                
+nCEO                         : 3         : output :                   :         :           :                
+TDO                          : 4         : output :                   :         :           :                
+VCC_IO                       : 5         : power  :                   : 5.0V    :           :                
+VCC_INT                      : 6         : power  :                   : 5.0V    :           :                
+demand[5]                    : 7         : input  : TTL               :         :           : N              
+emergency_req[0]             : 8         : input  : TTL               :         :           : N              
+countdown[1]                 : 9         : output : TTL               :         :           : N              
+countdown[2]                 : 10        : output : TTL               :         :           : N              
+GND*                         : 11        :        :                   :         :           :                
+demand[3]                    : 12        : input  : TTL               :         :           : N              
+demand[6]                    : 13        : input  : TTL               :         :           : N              
+GND*                         : 14        :        :                   :         :           :                
+GND_IO                       : 15        : gnd    :                   :         :           :                
+GND_INT                      : 16        : gnd    :                   :         :           :                
+GND*                         : 17        :        :                   :         :           :                
+remaining[3]                 : 18        : output : TTL               :         :           : N              
+green[2]                     : 19        : output : TTL               :         :           : N              
+GND*                         : 20        :        :                   :         :           :                
+GND*                         : 21        :        :                   :         :           :                
+remaining[4]                 : 22        : output : TTL               :         :           : N              
+countdown[4]                 : 23        : output : TTL               :         :           : N              
+VCC_IO                       : 24        : power  :                   : 5.0V    :           :                
+VCC_INT                      : 25        : power  :                   : 5.0V    :           :                
+red[0]                       : 26        : output : TTL               :         :           : N              
+GND*                         : 27        :        :                   :         :           :                
+countdown_valid[2]           : 28        : output : TTL               :         :           : N              
+countdown_valid[1]           : 29        : output : TTL               :         :           : N              
+countdown[18]                : 30        : output : TTL               :         :           : N              
+countdown[20]                : 31        : output : TTL               :         :           : N              
+countdown[22]                : 32        : output : TTL               :         :           : N              
+countdown[16]                : 33        : output : TTL               :         :           : N              
+TMS                          : 34        : input  :                   :         :           :                
+nSTATUS                      : 35        : bidir  :                   :         :           :                
+GND*                         : 36        :        :                   :         :           :                
+GND*                         : 37        :        :                   :         :           :                
+countdown[3]                 : 38        : output : TTL               :         :           : N              
+countdown[12]                : 39        : output : TTL               :         :           : N              
+GND_IO                       : 40        : gnd    :                   :         :           :                
+red[1]                       : 41        : output : TTL               :         :           : N              
+red[2]                       : 42        : output : TTL               :         :           : N              
+schedule_valid               : 43        : output : TTL               :         :           : N              
+remaining[2]                 : 44        : output : TTL               :         :           : N              
+VCC_IO                       : 45        : power  :                   : 5.0V    :           :                
+right_green[0]               : 46        : output : TTL               :         :           : N              
+GND*                         : 47        :        :                   :         :           :                
+GND*                         : 48        :        :                   :         :           :                
+GND*                         : 49        :        :                   :         :           :                
+GND_IO                       : 50        : gnd    :                   :         :           :                
+countdown[15]                : 51        : output : TTL               :         :           : N              
+VCC_INT                      : 52        : power  :                   : 5.0V    :           :                
+VCC_INT                      : 53        : power  :                   : 5.0V    :           :                
+tick_s                       : 54        : input  : TTL               :         :           : N              
+clk                          : 55        : input  : TTL               :         :           : N              
+demand[2]                    : 56        : input  : TTL               :         :           : N              
+GND_INT                      : 57        : gnd    :                   :         :           :                
+GND_INT                      : 58        : gnd    :                   :         :           :                
+countdown[9]                 : 59        : output : TTL               :         :           : N              
+countdown[10]                : 60        : output : TTL               :         :           : N              
+VCC_IO                       : 61        : power  :                   : 5.0V    :           :                
+countdown[11]                : 62        : output : TTL               :         :           : N              
+countdown[23]                : 63        : output : TTL               :         :           : N              
+GND*                         : 64        :        :                   :         :           :                
+GND*                         : 65        :        :                   :         :           :                
+GND_IO                       : 66        : gnd    :                   :         :           :                
+GND*                         : 67        :        :                   :         :           :                
+GND*                         : 68        :        :                   :         :           :                
+yellow[3]                    : 69        : output : TTL               :         :           : N              
+yellow[0]                    : 70        : output : TTL               :         :           : N              
+VCC_IO                       : 71        : power  :                   : 5.0V    :           :                
+GND*                         : 72        :        :                   :         :           :                
+right_green[3]               : 73        : output : TTL               :         :           : N              
+nCONFIG                      : 74        : input  :                   :         :           :                
+VCC_INT                      : 75        : power  :                   : 5.0V    :           :                
+MSEL1                        : 76        : input  :                   :         :           :                
+MSEL0                        : 77        : input  :                   :         :           :                
+countdown[21]                : 78        : output : TTL               :         :           : N              
+countdown[26]                : 79        : output : TTL               :         :           : N              
+countdown[27]                : 80        : output : TTL               :         :           : N              
+GND*                         : 81        :        :                   :         :           :                
+countdown_valid[3]           : 82        : output : TTL               :         :           : N              
+red[3]                       : 83        : output : TTL               :         :           : N              
+GND_INT                      : 84        : gnd    :                   :         :           :                
+GND_IO                       : 85        : gnd    :                   :         :           :                
+green[3]                     : 86        : output : TTL               :         :           : N              
+countdown_valid[0]           : 87        : output : TTL               :         :           : N              
+GND*                         : 88        :        :                   :         :           :                
+remaining[6]                 : 89        : output : TTL               :         :           : N              
+remaining[5]                 : 90        : output : TTL               :         :           : N              
+demand[7]                    : 91        : input  : TTL               :         :           : N              
+GND*                         : 92        :        :                   :         :           :                
+VCC_INT                      : 93        : power  :                   : 5.0V    :           :                
+VCC_IO                       : 94        : power  :                   : 5.0V    :           :                
+GND*                         : 95        :        :                   :         :           :                
+yellow[2]                    : 96        : output : TTL               :         :           : N              
+remaining[1]                 : 97        : output : TTL               :         :           : N              
+countdown[6]                 : 98        : output : TTL               :         :           : N              
+countdown[5]                 : 99        : output : TTL               :         :           : N              
+pending[0]                   : 100       : output : TTL               :         :           : N              
+demand[1]                    : 101       : input  : TTL               :         :           : N              
+countdown[0]                 : 102       : output : TTL               :         :           : N              
+GND_INT                      : 103       : gnd    :                   :         :           :                
+GND_IO                       : 104       : gnd    :                   :         :           :                
+TDI                          : 105       : input  :                   :         :           :                
+nCE                          : 106       : input  :                   :         :           :                
+DCLK                         : 107       : bidir  :                   :         :           :                
+DATA0                        : 108       : input  :                   :         :           :                
+demand[4]                    : 109       : input  : TTL               :         :           : N              
+right_green[2]               : 110       : output : TTL               :         :           : N              
+countdown[25]                : 111       : output : TTL               :         :           : N              
+countdown[24]                : 112       : output : TTL               :         :           : N              
+movement[1]                  : 113       : output : TTL               :         :           : N              
+emergency_active             : 114       : output : TTL               :         :           : N              
+VCC_IO                       : 115       : power  :                   : 5.0V    :           :                
+movement[0]                  : 116       : output : TTL               :         :           : N              
+yellow[1]                    : 117       : output : TTL               :         :           : N              
+green[1]                     : 118       : output : TTL               :         :           : N              
+GND*                         : 119       :        :                   :         :           :                
+GND*                         : 120       :        :                   :         :           :                
+pending[1]                   : 121       : output : TTL               :         :           : N              
+countdown[19]                : 122       : output : TTL               :         :           : N              
+VCC_INT                      : 123       : power  :                   : 5.0V    :           :                
+adaptive                     : 124       : input  : TTL               :         :           : N              
+emergency_req[1]             : 125       : input  : TTL               :         :           : N              
+rst                          : 126       : input  : TTL               :         :           : N              
+GND_INT                      : 127       : gnd    :                   :         :           :                
+GND*                         : 128       :        :                   :         :           :                
+GND_IO                       : 129       : gnd    :                   :         :           :                
+stage[0]                     : 130       : output : TTL               :         :           : N              
+GND*                         : 131       :        :                   :         :           :                
+right_green[1]               : 132       : output : TTL               :         :           : N              
+stage[1]                     : 133       : output : TTL               :         :           : N              
+VCC_IO                       : 134       : power  :                   : 5.0V    :           :                
+remaining[0]                 : 135       : output : TTL               :         :           : N              
+countdown[14]                : 136       : output : TTL               :         :           : N              
+countdown[7]                 : 137       : output : TTL               :         :           : N              
+countdown[13]                : 138       : output : TTL               :         :           : N              
+GND_IO                       : 139       : gnd    :                   :         :           :                
+countdown[8]                 : 140       : output : TTL               :         :           : N              
+GND*                         : 141       :        :                   :         :           :                
+countdown[17]                : 142       : output : TTL               :         :           : N              
+demand[0]                    : 143       : input  : TTL               :         :           : N              
+green[0]                     : 144       : output : TTL               :         :           : N              

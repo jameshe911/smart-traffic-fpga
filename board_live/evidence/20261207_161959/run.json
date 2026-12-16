@@ -1,0 +1,47 @@
+{
+  "started": "2026-12-07T16:19:59.9335386+08:00",
+  "status": "programmed_pending_physical_observation_and_clock_calibration",
+  "purpose": "Traffic system hardware bring-up, provisional 6MHz on PIN55",
+  "steps": [
+    {
+      "name": "compile",
+      "executable": "E:/quartus/bin/quartus_sh.exe",
+      "arguments": [
+        "--flow",
+        "compile",
+        "traffic_board"
+      ],
+      "cwd": "Q:\\outputs\\traffic_fpga\\board_live",
+      "started": "2026-12-07T16:20:00.0172271+08:00",
+      "exit_code": 0,
+      "finished": "2026-12-07T16:20:11.9219421+08:00"
+    },
+    {
+      "name": "jtagconfig",
+      "executable": "E:/quartus/bin/jtagconfig.exe",
+      "arguments": [],
+      "cwd": "Q:\\outputs\\traffic_fpga\\board_live",
+      "started": "2026-12-07T16:20:12.0379936+08:00",
+      "exit_code": 0,
+      "finished": "2026-12-07T16:20:12.6518591+08:00"
+    },
+    {
+      "name": "program",
+      "executable": "E:/quartus/bin/quartus_pgm.exe",
+      "arguments": [
+        "-c",
+        "USB-Blaster",
+        "-m",
+        "JTAG",
+        "-o",
+        "p;build/traffic_board.sof"
+      ],
+      "cwd": "Q:\\outputs\\traffic_fpga\\board_live",
+      "started": "2026-12-07T16:20:12.6549600+08:00",
+      "exit_code": 0,
+      "finished": "2026-12-07T16:20:14.2962971+08:00"
+    }
+  ],
+  "reviewed_pin_count": 49,
+  "finished": "2026-12-07T16:20:14.2997033+08:00"
+}

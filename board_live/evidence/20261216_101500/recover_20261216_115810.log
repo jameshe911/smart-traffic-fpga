@@ -1,0 +1,15 @@
+2026-12-16 11:58:10 接续排查。此前两轮监视均未记录上线，5 次下载未找到线缆，成功 0 次。默认工作目录失效两次，改从 OneDrive 工程目录读取成功。复查历史记录、系统驱动和 JTAG。
+2026-12-16 11:58:11 
+KeyName                        Data
+-------                        ----
+DEVPKEY_Device_Service         AlteraUSBBlaster
+DEVPKEY_Device_LocationInfo    Port_#0007.Hub_#0002
+DEVPKEY_Device_IsPresent       False
+DEVPKEY_Device_LastArrivalDate 2026/12/16 10:31:37
+DEVPKEY_Device_LastRemovalDate 2026/12/16 10:31:45
+
+
+2026-12-16 11:58:11 历史 SOF 校验通过 1 次。E:\quartus\bin64 初扫 No JTAG hardware available。
+2026-12-16 11:58:47 本轮监视结束，相关设备或电缆可见 False，配置成功 0 次，下载失败 0 次。未新增板测。
+
+Final driver check 2026-12-16: registry binding AlteraUSBBlaster present; usbblstr.sys exists (129448 bytes); PnP IsPresent=False; last arrival 10:31:37, removal 10:31:45; administrator=False; installation/re-scan not permitted; no JTAG available; no programming performed.

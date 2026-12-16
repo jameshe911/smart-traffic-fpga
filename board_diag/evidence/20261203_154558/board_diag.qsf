@@ -1,0 +1,10 @@
+set_global_assignment -name FAMILY "FLEX 10K"
+set_global_assignment -name DEVICE EPF10K20TC144-3
+set_global_assignment -name TOP_LEVEL_ENTITY board_diag
+set_global_assignment -name VERILOG_FILE board_diag.v
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY build
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
+set_location_assignment PIN_72 -to switch_a0
+set_location_assignment PIN_33 -to key_k0
+set_location_assignment PIN_110 -to led_x0
+set_location_assignment PIN_111 -to led_x1

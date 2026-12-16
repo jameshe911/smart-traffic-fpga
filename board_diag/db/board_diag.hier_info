@@ -1,0 +1,7 @@
+|board_diag
+switch_a0 => led_x0.DATAIN
+key_k0 => led_x1.DATAIN
+led_x0 <= switch_a0.DB_MAX_OUTPUT_PORT_TYPE
+led_x1 <= key_k0.DB_MAX_OUTPUT_PORT_TYPE
+
+

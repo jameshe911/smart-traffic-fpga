@@ -1,0 +1,6 @@
+
+Algorithm : SHA256
+Hash      : 47CABB97721EBB53FAB6182DA13D845790480765883114EBE48CA9BD6DBE5855
+Path      : C:\Users\17412\OneDrive\文档\Codex\2026-12-03\fpga-verilog-hdl\outputs\traffic_fpga\board_live\build\traffic_board.sof
+
+

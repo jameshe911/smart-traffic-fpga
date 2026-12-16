@@ -1,0 +1,135 @@
+{
+  "started": "2026-12-03T15:04:01.528680+08:00",
+  "status": "passed",
+  "steps": [
+    {
+      "name": "rtl_sim",
+      "command": [
+        "wsl.exe",
+        "-d",
+        "Ubuntu-24.04",
+        "--",
+        "sh",
+        "/mnt/c/Users/17412/Documents/Codex/2026-12-03/fpga-verilog-hdl/outputs/traffic_fpga/scripts/run_sim.sh"
+      ],
+      "cwd": "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga",
+      "started": "2026-12-03T15:04:01.580209+08:00",
+      "stderr": "rtl_sim.stderr.log",
+      "exit_code": 0,
+      "finished": "2026-12-03T15:04:03.149170+08:00"
+    },
+    {
+      "name": "create_projects",
+      "command": [
+        "E:\\quartus\\bin\\quartus_sh.exe",
+        "-t",
+        "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga\\scripts\\create_quartus.tcl"
+      ],
+      "cwd": "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga",
+      "started": "2026-12-03T15:04:03.150168+08:00",
+      "exit_code": 0,
+      "finished": "2026-12-03T15:04:03.600245+08:00"
+    },
+    {
+      "name": "core_compile",
+      "command": [
+        "E:\\quartus\\bin\\quartus_sh.exe",
+        "--flow",
+        "compile",
+        "traffic_core"
+      ],
+      "cwd": "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga\\quartus",
+      "started": "2026-12-03T15:04:03.601243+08:00",
+      "exit_code": 0,
+      "finished": "2026-12-03T15:04:11.954170+08:00"
+    },
+    {
+      "name": "top_compile",
+      "command": [
+        "E:\\quartus\\bin\\quartus_sh.exe",
+        "--flow",
+        "compile",
+        "traffic_top"
+      ],
+      "cwd": "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga\\quartus",
+      "started": "2026-12-03T15:04:11.954170+08:00",
+      "exit_code": 0,
+      "finished": "2026-12-03T15:04:24.387693+08:00"
+    },
+    {
+      "name": "vectors",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga\\scripts\\verify_quartus_sim.py"
+      ],
+      "cwd": "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga",
+      "started": "2026-12-03T15:04:24.388692+08:00",
+      "exit_code": 0,
+      "finished": "2026-12-03T15:04:24.732299+08:00"
+    },
+    {
+      "name": "functional_netlist",
+      "command": [
+        "E:\\quartus\\bin\\quartus_map.exe",
+        "traffic_core",
+        "--generate_functional_sim_netlist"
+      ],
+      "cwd": "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga\\quartus",
+      "started": "2026-12-03T15:04:24.733302+08:00",
+      "exit_code": 0,
+      "finished": "2026-12-03T15:04:26.732782+08:00"
+    },
+    {
+      "name": "quartus_sim",
+      "command": [
+        "E:\\quartus\\bin\\quartus_sim.exe",
+        "traffic_core",
+        "--mode=functional",
+        "--vector_source=../evidence/core_stimulus.vwf",
+        "--simulation_results_format=VCD"
+      ],
+      "cwd": "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga\\quartus",
+      "started": "2026-12-03T15:04:26.733782+08:00",
+      "exit_code": 0,
+      "finished": "2026-12-03T15:04:31.785722+08:00"
+    },
+    {
+      "name": "quartus_compare",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga\\scripts\\verify_quartus_sim.py",
+        "--compare",
+        "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga\\evidence\\quartus_core.vcd"
+      ],
+      "cwd": "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga",
+      "started": "2026-12-03T15:04:31.788723+08:00",
+      "exit_code": 0,
+      "finished": "2026-12-03T15:04:32.386718+08:00"
+    },
+    {
+      "name": "plots",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1201-1055-0_26.1201.1055.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga\\scripts\\plot_evidence.py"
+      ],
+      "cwd": "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga",
+      "started": "2026-12-03T15:04:32.386718+08:00",
+      "exit_code": 0,
+      "finished": "2026-12-03T15:04:36.259038+08:00"
+    }
+  ],
+  "sha256": {
+    "rtl/input_filter.v": "59fa1f1d0e8660a8ee87e79916b05e2c3acb020ecaf0e74ac50efb6a1098ad0e",
+    "rtl/traffic_core.v": "ed14ea872582099bf45ec360ef8231773d3980d4c871d4d27b0edb847a6788a7",
+    "rtl/traffic_top.v": "35f4cac6cf6d2b4b3f08a02ae073d0accab1bbcf2a663c8dbe47b323f357c00f",
+    "sim/tb_traffic_core.v": "b7e04e2be3be3cf228e65b175f6c7eeb043c8637dcff4d932854e135013f481a",
+    "sim/tb_traffic_top.v": "495096c2f8559ca4e01d0c86c0c6f2b75059c4ac9fc90fb1a04b02c5a0ea45d0",
+    "scripts/create_quartus.tcl": "03264b8c6d20b9bb545afd18919c7cc9a1f58aa87ecb1ec8eb76cbe19af65ac3",
+    "scripts/plot_evidence.py": "41419f1d1ede2eb1c8271083052708a40b108cc039e69813dfc1a540eb2bffd1",
+    "scripts/requirements.txt": "a87bfb121a03c322c60de8e5c17df343546cb785ffb2168018a35a7d1ba4b8e4",
+    "scripts/run_sim.sh": "89b07d412a39ea80f55d41001ec21e33e47ec07bb9bc534f828972524718eae9",
+    "scripts/run_verify.py": "cf2b1feb27ca2800dcff660d6afc86e74bb7020793cfd16219a8fa8b7fe660df",
+    "scripts/verify_quartus_sim.py": "590401b967692fd226bd89dc62e6d2a9610fd5782d97ab66d8e22792cfdeca4e"
+  },
+  "finished": "2026-12-03T15:04:36.274045+08:00"
+}

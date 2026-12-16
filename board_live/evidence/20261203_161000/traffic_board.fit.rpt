@@ -1,0 +1,864 @@
+Fitter report for traffic_board
+Thu Dec 03 16:10:09 2026
+Quartus II Version 9.0 Build 132 02/25/2009 SJ Full Version
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Fitter Summary
+  3. Fitter Settings
+  4. Parallel Compilation
+  5. Fitter Device Options
+  6. Input Pins
+  7. Output Pins
+  8. All Package Pins
+  9. Control Signals
+ 10. Global & Other Fast Signals
+ 11. Carry Chains
+ 12. Cascade Chains
+ 13. Non-Global High Fan-Out Signals
+ 14. Peripheral Signals
+ 15. LAB
+ 16. Local Routing Interconnect
+ 17. LAB External Interconnect
+ 18. Row Interconnect
+ 19. LAB Column Interconnect
+ 20. LAB Column Interconnect
+ 21. Fitter Resource Usage Summary
+ 22. Fitter Resource Utilization by Entity
+ 23. Delay Chain Summary
+ 24. Pin-Out File
+ 25. Fitter Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++------------------------------------------------------------------+
+; Fitter Summary                                                   ;
++-----------------------+------------------------------------------+
+; Fitter Status         ; Successful - Thu Dec 03 16:10:09 2026    ;
+; Quartus II Version    ; 9.0 Build 132 02/25/2009 SJ Full Version ;
+; Revision Name         ; traffic_board                            ;
+; Top-level Entity Name ; traffic_board                            ;
+; Family                ; FLEX10K                                  ;
+; Device                ; EPF10K20TC144-3                          ;
+; Timing Models         ; Final                                    ;
+; Total logic elements  ; 1,011 / 1,152 ( 88 % )                   ;
+; Total pins            ; 49 / 102 ( 48 % )                        ;
+; Total memory bits     ; 0 / 12,288 ( 0 % )                       ;
++-----------------------+------------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------+
+; Fitter Settings                                                                                      ;
++------------------------------------------------------------+--------------------+--------------------+
+; Option                                                     ; Setting            ; Default Value      ;
++------------------------------------------------------------+--------------------+--------------------+
+; Device                                                     ; EPF10K20TC144-3    ;                    ;
+; Use smart compilation                                      ; Off                ; Off                ;
+; Use TimeQuest Timing Analyzer                              ; Off                ; Off                ;
+; Router Timing Optimization Level                           ; Normal             ; Normal             ;
+; Placement Effort Multiplier                                ; 1.0                ; 1.0                ;
+; Router Effort Multiplier                                   ; 1.0                ; 1.0                ;
+; Optimize Timing                                            ; Normal compilation ; Normal compilation ;
+; Optimize Timing for ECOs                                   ; Off                ; Off                ;
+; Regenerate full fit report during ECO compiles             ; Off                ; Off                ;
+; Optimize IOC Register Placement for Timing                 ; On                 ; On                 ;
+; Limit to One Fitting Attempt                               ; Off                ; Off                ;
+; Final Placement Optimizations                              ; Automatically      ; Automatically      ;
+; Fitter Aggressive Routability Optimizations                ; Automatically      ; Automatically      ;
+; Fitter Initial Placement Seed                              ; 1                  ; 1                  ;
+; Slow Slew Rate                                             ; Off                ; Off                ;
+; Auto Global Memory Control Signals                         ; Off                ; Off                ;
+; Logic Cell Insertion - Individual Logic Cells              ; On                 ; On                 ;
+; Logic Cell Insertion - I/Os Fed By Carry or Cascade Chains ; On                 ; On                 ;
+; Fitter Effort                                              ; Auto Fit           ; Auto Fit           ;
+; Auto Global Clock                                          ; On                 ; On                 ;
+; Auto Global Output Enable                                  ; On                 ; On                 ;
+; Auto Global Register Control Signals                       ; On                 ; On                 ;
+; Force Fitter to Avoid Periphery Placement Warnings         ; Off                ; Off                ;
++------------------------------------------------------------+--------------------+--------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 20          ;
+; Maximum allowed            ; 4           ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 1           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     1 processor            ; 100.0%      ;
+;     2-17 processors        ; 100.0%      ;
+;     18-19 processors       ;   0.0%      ;
+;     20 processors          ;   0.0%      ;
++----------------------------+-------------+
+
+
++--------------------------------------------------------------------+
+; Fitter Device Options                                              ;
++----------------------------------------------+---------------------+
+; Option                                       ; Setting             ;
++----------------------------------------------+---------------------+
+; Enable user-supplied start-up clock (CLKUSR) ; Off                 ;
+; Enable device-wide reset (DEV_CLRn)          ; Off                 ;
+; Enable device-wide output enable (DEV_OE)    ; Off                 ;
+; Enable INIT_DONE output                      ; Off                 ;
+; Configuration scheme                         ; Passive Serial      ;
+; nWS, nRS, nCS, CS                            ; Unreserved          ;
+; RDYnBUSY                                     ; Unreserved          ;
+; Data[7..1]                                   ; Unreserved          ;
+; Reserve all unused pins                      ; As input tri-stated ;
+; Base pin-out file on sameframe device        ; Off                 ;
++----------------------------------------------+---------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------+
+; Input Pins                                                                                                                                          ;
++---------------------+-------+-----+------+---------+--------+--------------+-------------------------+---------------+---------------+--------------+
+; Name                ; Pin # ; Row ; Col. ; Fan-Out ; Global ; I/O Register ; Use Local Routing Input ; Power Up High ; Single-Pin CE ; I/O Standard ;
++---------------------+-------+-----+------+---------+--------+--------------+-------------------------+---------------+---------------+--------------+
+; emergency_keys[0]   ; 33    ;  F  ; --   ; 2       ; no     ; no           ; no                      ; no            ; no            ; TTL          ;
+; emergency_keys[1]   ; 36    ; --  ; 24   ; 2       ; no     ; no           ; no                      ; no            ; no            ; TTL          ;
+; reset_n             ; 43    ; --  ; 18   ; 26      ; no     ; no           ; no                      ; no            ; no            ; TTL          ;
+; clk                 ; 55    ; --  ; --   ; 220     ; yes    ; no           ; no                      ; no            ; no            ; TTL          ;
+; segment_invert      ; 64    ; --  ; 9    ; 8       ; no     ; no           ; no                      ; no            ; no            ; TTL          ;
+; display_enable      ; 67    ; --  ; 8    ; 1       ; no     ; no           ; no                      ; no            ; no            ; TTL          ;
+; digit_invert        ; 65    ; --  ; 9    ; 8       ; no     ; no           ; no                      ; no            ; no            ; TTL          ;
+; left_display_switch ; 63    ; --  ; 10   ; 1       ; no     ; no           ; no                      ; no            ; no            ; TTL          ;
+; adaptive_switch     ; 62    ; --  ; 11   ; 1       ; no     ; no           ; no                      ; no            ; no            ; TTL          ;
+; demand_switches[2]  ; 78    ;  F  ; --   ; 1       ; no     ; no           ; no                      ; no            ; no            ; TTL          ;
+; demand_switches[3]  ; 79    ;  F  ; --   ; 1       ; no     ; no           ; no                      ; no            ; no            ; TTL          ;
+; demand_switches[6]  ; 82    ;  E  ; --   ; 1       ; no     ; no           ; no                      ; no            ; no            ; TTL          ;
+; demand_switches[7]  ; 83    ;  E  ; --   ; 1       ; no     ; no           ; no                      ; no            ; no            ; TTL          ;
+; demand_switches[1]  ; 73    ; --  ; 1    ; 1       ; no     ; no           ; no                      ; no            ; no            ; TTL          ;
+; demand_switches[0]  ; 72    ; --  ; 3    ; 1       ; no     ; no           ; no                      ; no            ; no            ; TTL          ;
+; demand_switches[4]  ; 80    ;  F  ; --   ; 1       ; no     ; no           ; no                      ; no            ; no            ; TTL          ;
+; demand_switches[5]  ; 81    ;  F  ; --   ; 1       ; no     ; no           ; no                      ; no            ; no            ; TTL          ;
++---------------------+-------+-----+------+---------+--------+--------------+-------------------------+---------------+---------------+--------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Output Pins                                                                                                                                                                                 ;
++-----------------+-------+-----+------+--------------+--------------------------+---------------+----------------+---------------+---------------+------------+---------------+--------------+
+; Name            ; Pin # ; Row ; Col. ; I/O Register ; Use Local Routing Output ; Power Up High ; Slow Slew Rate ; Single-Pin OE ; Single-Pin CE ; Open Drain ; TRI Primitive ; I/O Standard ;
++-----------------+-------+-----+------+--------------+--------------------------+---------------+----------------+---------------+---------------+------------+---------------+--------------+
+; leds[0]         ; 110   ; --  ; 1    ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; no            ; TTL          ;
+; leds[1]         ; 111   ; --  ; 1    ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; no            ; TTL          ;
+; leds[3]         ; 113   ; --  ; 3    ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; no            ; TTL          ;
+; leds[4]         ; 114   ; --  ; 4    ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; no            ; TTL          ;
+; leds[6]         ; 117   ; --  ; 5    ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; no            ; TTL          ;
+; leds[7]         ; 118   ; --  ; 6    ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; no            ; TTL          ;
+; leds[9]         ; 97    ;  B  ; --   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; no            ; TTL          ;
+; leds[10]        ; 98    ;  B  ; --   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; no            ; TTL          ;
+; segments[0]     ; 136   ; --  ; 20   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; yes           ; TTL          ;
+; digit_select[0] ; 119   ; --  ; 7    ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; yes           ; TTL          ;
+; digit_select[1] ; 120   ; --  ; 8    ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; yes           ; TTL          ;
+; digit_select[2] ; 121   ; --  ; 10   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; yes           ; TTL          ;
+; segments[5]     ; 142   ; --  ; 24   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; yes           ; TTL          ;
+; digit_select[3] ; 130   ; --  ; 15   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; yes           ; TTL          ;
+; segments[4]     ; 141   ; --  ; 23   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; yes           ; TTL          ;
+; digit_select[4] ; 131   ; --  ; 16   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; yes           ; TTL          ;
+; digit_select[5] ; 132   ; --  ; 16   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; yes           ; TTL          ;
+; segments[3]     ; 140   ; --  ; 22   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; yes           ; TTL          ;
+; segments[2]     ; 138   ; --  ; 21   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; yes           ; TTL          ;
+; digit_select[6] ; 133   ; --  ; 18   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; yes           ; TTL          ;
+; segments[1]     ; 137   ; --  ; 20   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; yes           ; TTL          ;
+; digit_select[7] ; 135   ; --  ; 19   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; yes           ; TTL          ;
+; segments[7]     ; 144   ;  A  ; --   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; yes           ; TTL          ;
+; segments[6]     ; 143   ;  A  ; --   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; yes           ; TTL          ;
+; debug_leds[0]   ; 100   ;  A  ; --   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; no            ; TTL          ;
+; debug_leds[1]   ; 101   ;  A  ; --   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; no            ; TTL          ;
+; debug_leds[2]   ; 102   ;  A  ; --   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; no            ; TTL          ;
+; debug_leds[3]   ; 109   ;  A  ; --   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; no            ; TTL          ;
+; leds[2]         ; 112   ; --  ; 2    ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; no            ; TTL          ;
+; leds[5]         ; 116   ; --  ; 4    ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; no            ; TTL          ;
+; leds[8]         ; 96    ;  B  ; --   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; no            ; TTL          ;
+; leds[11]        ; 99    ;  B  ; --   ; no           ; no                       ; no            ; no             ; no            ; no            ; no         ; no            ; TTL          ;
++-----------------+-------+-----+------+--------------+--------------------------+---------------+----------------+---------------+---------------+------------+---------------+--------------+
+
+
++--------------------------------------------+
+; All Package Pins                           ;
++-------+---------------------+--------------+
+; Pin # ; Usage               ; I/O Standard ;
++-------+---------------------+--------------+
+; 1     ; #TCK                ;              ;
+; 2     ; ^CONF_DONE          ;              ;
+; 3     ; ^nCEO               ;              ;
+; 4     ; #TDO                ;              ;
+; 5     ; VCC_IO              ;              ;
+; 6     ; VCC_INT             ;              ;
+; 7     ; RESERVED_INPUT      ;              ;
+; 8     ; RESERVED_INPUT      ;              ;
+; 9     ; RESERVED_INPUT      ;              ;
+; 10    ; RESERVED_INPUT      ;              ;
+; 11    ; RESERVED_INPUT      ;              ;
+; 12    ; RESERVED_INPUT      ;              ;
+; 13    ; RESERVED_INPUT      ;              ;
+; 14    ; RESERVED_INPUT      ;              ;
+; 15    ; GND_IO              ;              ;
+; 16    ; GND_INT             ;              ;
+; 17    ; RESERVED_INPUT      ;              ;
+; 18    ; RESERVED_INPUT      ;              ;
+; 19    ; RESERVED_INPUT      ;              ;
+; 20    ; RESERVED_INPUT      ;              ;
+; 21    ; RESERVED_INPUT      ;              ;
+; 22    ; RESERVED_INPUT      ;              ;
+; 23    ; RESERVED_INPUT      ;              ;
+; 24    ; VCC_IO              ;              ;
+; 25    ; VCC_INT             ;              ;
+; 26    ; RESERVED_INPUT      ;              ;
+; 27    ; RESERVED_INPUT      ;              ;
+; 28    ; RESERVED_INPUT      ;              ;
+; 29    ; RESERVED_INPUT      ;              ;
+; 30    ; RESERVED_INPUT      ;              ;
+; 31    ; RESERVED_INPUT      ;              ;
+; 32    ; RESERVED_INPUT      ;              ;
+; 33    ; emergency_keys[0]   ; TTL          ;
+; 34    ; #TMS                ;              ;
+; 35    ; ^nSTATUS            ;              ;
+; 36    ; emergency_keys[1]   ; TTL          ;
+; 37    ; RESERVED_INPUT      ;              ;
+; 38    ; RESERVED_INPUT      ;              ;
+; 39    ; RESERVED_INPUT      ;              ;
+; 40    ; GND_IO              ;              ;
+; 41    ; RESERVED_INPUT      ;              ;
+; 42    ; RESERVED_INPUT      ;              ;
+; 43    ; reset_n             ; TTL          ;
+; 44    ; RESERVED_INPUT      ;              ;
+; 45    ; VCC_IO              ;              ;
+; 46    ; RESERVED_INPUT      ;              ;
+; 47    ; RESERVED_INPUT      ;              ;
+; 48    ; RESERVED_INPUT      ;              ;
+; 49    ; RESERVED_INPUT      ;              ;
+; 50    ; GND_IO              ;              ;
+; 51    ; RESERVED_INPUT      ;              ;
+; 52    ; VCC_INT             ;              ;
+; 53    ; VCC_INT             ;              ;
+; 54    ; GND+                ;              ;
+; 55    ; clk                 ; TTL          ;
+; 56    ; GND+                ;              ;
+; 57    ; GND_INT             ;              ;
+; 58    ; GND_INT             ;              ;
+; 59    ; RESERVED_INPUT      ;              ;
+; 60    ; RESERVED_INPUT      ;              ;
+; 61    ; VCC_IO              ;              ;
+; 62    ; adaptive_switch     ; TTL          ;
+; 63    ; left_display_switch ; TTL          ;
+; 64    ; segment_invert      ; TTL          ;
+; 65    ; digit_invert        ; TTL          ;
+; 66    ; GND_IO              ;              ;
+; 67    ; display_enable      ; TTL          ;
+; 68    ; RESERVED_INPUT      ;              ;
+; 69    ; RESERVED_INPUT      ;              ;
+; 70    ; RESERVED_INPUT      ;              ;
+; 71    ; VCC_IO              ;              ;
+; 72    ; demand_switches[0]  ; TTL          ;
+; 73    ; demand_switches[1]  ; TTL          ;
+; 74    ; ^nCONFIG            ;              ;
+; 75    ; VCC_INT             ;              ;
+; 76    ; ^MSEL1              ;              ;
+; 77    ; ^MSEL0              ;              ;
+; 78    ; demand_switches[2]  ; TTL          ;
+; 79    ; demand_switches[3]  ; TTL          ;
+; 80    ; demand_switches[4]  ; TTL          ;
+; 81    ; demand_switches[5]  ; TTL          ;
+; 82    ; demand_switches[6]  ; TTL          ;
+; 83    ; demand_switches[7]  ; TTL          ;
+; 84    ; GND_INT             ;              ;
+; 85    ; GND_IO              ;              ;
+; 86    ; RESERVED_INPUT      ;              ;
+; 87    ; RESERVED_INPUT      ;              ;
+; 88    ; RESERVED_INPUT      ;              ;
+; 89    ; RESERVED_INPUT      ;              ;
+; 90    ; RESERVED_INPUT      ;              ;
+; 91    ; RESERVED_INPUT      ;              ;
+; 92    ; RESERVED_INPUT      ;              ;
+; 93    ; VCC_INT             ;              ;
+; 94    ; VCC_IO              ;              ;
+; 95    ; RESERVED_INPUT      ;              ;
+; 96    ; leds[8]             ; TTL          ;
+; 97    ; leds[9]             ; TTL          ;
+; 98    ; leds[10]            ; TTL          ;
+; 99    ; leds[11]            ; TTL          ;
+; 100   ; debug_leds[0]       ; TTL          ;
+; 101   ; debug_leds[1]       ; TTL          ;
+; 102   ; debug_leds[2]       ; TTL          ;
+; 103   ; GND_INT             ;              ;
+; 104   ; GND_IO              ;              ;
+; 105   ; #TDI                ;              ;
+; 106   ; ^nCE                ;              ;
+; 107   ; ^DCLK               ;              ;
+; 108   ; ^DATA0              ;              ;
+; 109   ; debug_leds[3]       ; TTL          ;
+; 110   ; leds[0]             ; TTL          ;
+; 111   ; leds[1]             ; TTL          ;
+; 112   ; leds[2]             ; TTL          ;
+; 113   ; leds[3]             ; TTL          ;
+; 114   ; leds[4]             ; TTL          ;
+; 115   ; VCC_IO              ;              ;
+; 116   ; leds[5]             ; TTL          ;
+; 117   ; leds[6]             ; TTL          ;
+; 118   ; leds[7]             ; TTL          ;
+; 119   ; digit_select[0]     ; TTL          ;
+; 120   ; digit_select[1]     ; TTL          ;
+; 121   ; digit_select[2]     ; TTL          ;
+; 122   ; RESERVED_INPUT      ;              ;
+; 123   ; VCC_INT             ;              ;
+; 124   ; GND+                ;              ;
+; 125   ; GND+                ;              ;
+; 126   ; GND+                ;              ;
+; 127   ; GND_INT             ;              ;
+; 128   ; RESERVED_INPUT      ;              ;
+; 129   ; GND_IO              ;              ;
+; 130   ; digit_select[3]     ; TTL          ;
+; 131   ; digit_select[4]     ; TTL          ;
+; 132   ; digit_select[5]     ; TTL          ;
+; 133   ; digit_select[6]     ; TTL          ;
+; 134   ; VCC_IO              ;              ;
+; 135   ; digit_select[7]     ; TTL          ;
+; 136   ; segments[0]         ; TTL          ;
+; 137   ; segments[1]         ; TTL          ;
+; 138   ; segments[2]         ; TTL          ;
+; 139   ; GND_IO              ;              ;
+; 140   ; segments[3]         ; TTL          ;
+; 141   ; segments[4]         ; TTL          ;
+; 142   ; segments[5]         ; TTL          ;
+; 143   ; segments[6]         ; TTL          ;
+; 144   ; segments[7]         ; TTL          ;
++-------+---------------------+--------------+
+
+
++-----------------------------------------------------------------------------------------------------------------+
+; Control Signals                                                                                                 ;
++--------------------------------------------------------------+---------+---------+---------------+--------------+
+; Name                                                         ; Pin #   ; Fan-Out ; Usage         ; Global Usage ;
++--------------------------------------------------------------+---------+---------+---------------+--------------+
+; display_enable~2                                             ; LC1_F19 ; 16      ; Output enable ; Non-global   ;
+; reset_n                                                      ; 43      ; 26      ; Async. clear  ; Non-global   ;
+; clk                                                          ; 55      ; 220     ; Clock         ; Pin          ;
+; traffic_top:system_inst|traffic_core:core|elapsed~57         ; LC5_F21 ; 7       ; Clock enable  ; Non-global   ;
+; traffic_top:system_inst|always1~0_wirecell                   ; LC1_D14 ; 7       ; Clock enable  ; Non-global   ;
+; traffic_top:system_inst|traffic_core:core|plan~212           ; LC8_E18 ; 10      ; Clock enable  ; Non-global   ;
+; traffic_top:system_inst|traffic_core:core|emergency_active~6 ; LC3_E8  ; 5       ; Clock enable  ; Non-global   ;
+; traffic_top:system_inst|segment_on~47                        ; LC2_A24 ; 8       ; Clock enable  ; Non-global   ;
+; traffic_top:system_inst|traffic_core:core|normal_next~13     ; LC2_E12 ; 2       ; Clock enable  ; Non-global   ;
+; traffic_top:system_inst|input_filter:filter|sample_count~28  ; LC1_E2  ; 61      ; Clock enable  ; Non-global   ;
++--------------------------------------------------------------+---------+---------+---------------+--------------+
+
+
++---------------------------------+
+; Global & Other Fast Signals     ;
++------+-------+---------+--------+
+; Name ; Pin # ; Fan-Out ; Global ;
++------+-------+---------+--------+
+; clk  ; 55    ; 220     ; yes    ;
++------+-------+---------+--------+
+
+
++---------------------------------------------+
+; Carry Chains                                ;
++--------------------+------------------------+
+; Carry Chain Length ; Number of Carry Chains ;
++--------------------+------------------------+
+; 0 - 1              ; 0                      ;
+; 2 - 3              ; 0                      ;
+; 4 - 5              ; 12                     ;
+; 6 - 7              ; 13                     ;
+; 8 - 9              ; 12                     ;
+; 10 - 11            ; 0                      ;
+; 12 - 13            ; 2                      ;
+; 14 - 15            ; 0                      ;
+; 16 - 17            ; 0                      ;
+; 18 - 19            ; 2                      ;
+; 20 - 21            ; 0                      ;
+; 22 - 23            ; 2                      ;
++--------------------+------------------------+
+
+
++----------------+
+; Cascade Chains ;
++--------+-------+
+; Length ; Count ;
++--------+-------+
+; 2      ; 12    ;
+; 3      ; 3     ;
++--------+-------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Non-Global High Fan-Out Signals                                                                                                                                             ;
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+
+; Name                                                                                                                                                              ; Fan-Out ;
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+
+; traffic_top:system_inst|reset_pipe[1]~2                                                                                                                           ; 147     ;
+; traffic_top:system_inst|traffic_core:core|movement[0]~17                                                                                                          ; 79      ;
+; traffic_top:system_inst|traffic_core:core|movement[1]~18                                                                                                          ; 77      ;
+; traffic_top:system_inst|input_filter:filter|sample_count~29                                                                                                       ; 61      ;
+; traffic_top:system_inst|input_filter:filter|filtered[3]~86                                                                                                        ; 51      ;
+; traffic_top:system_inst|digit[1]~9                                                                                                                                ; 50      ;
+; traffic_top:system_inst|traffic_core:core|stage[1]~30                                                                                                             ; 37      ;
+; reset_n                                                                                                                                                           ; 26      ;
+; traffic_top:system_inst|always1~2                                                                                                                                 ; 24      ;
+; traffic_top:system_inst|traffic_core:core|stage[0]~29                                                                                                             ; 19      ;
+; display_enable~2                                                                                                                                                  ; 16      ;
+; traffic_top:system_inst|traffic_core:core|remaining[0]~87                                                                                                         ; 14      ;
+; traffic_top:system_inst|blank~6                                                                                                                                   ; 14      ;
+; traffic_top:system_inst|input_filter:filter|lpm_counter:sample_count_rtl_2|alt_counter_f10ke:wysi_counter|counter_cell[0]~COUT                                    ; 14      ;
+; traffic_top:system_inst|traffic_core:core|remaining[5]~82                                                                                                         ; 13      ;
+; traffic_top:system_inst|traffic_core:core|remaining[4]~83                                                                                                         ; 13      ;
+; traffic_top:system_inst|digit[0]~10                                                                                                                               ; 13      ;
+; traffic_top:system_inst|input_filter:filter|filtered[2]~91                                                                                                        ; 13      ;
+; traffic_top:system_inst|input_filter:filter|Equal0~12                                                                                                             ; 13      ;
+; traffic_top:system_inst|input_filter:filter|Equal0~9                                                                                                              ; 13      ;
+; traffic_top:system_inst|input_filter:filter|sample_count~28_wirecell                                                                                              ; 13      ;
+; traffic_top:system_inst|traffic_core:core|plan[2][4]~215                                                                                                          ; 13      ;
+; traffic_top:system_inst|Add1~2                                                                                                                                    ; 13      ;
+; traffic_top:system_inst|traffic_core:core|remaining[3]~84                                                                                                         ; 12      ;
+; traffic_top:system_inst|traffic_core:core|remaining[2]~86                                                                                                         ; 12      ;
+; traffic_top:system_inst|traffic_core:core|Equal3~2                                                                                                                ; 12      ;
+; traffic_top:system_inst|traffic_core:core|green[1]~8                                                                                                              ; 12      ;
+; traffic_top:system_inst|traffic_core:core|green[0]~10                                                                                                             ; 12      ;
+; traffic_top:system_inst|traffic_core:core|remaining[6]~81                                                                                                         ; 11      ;
+; traffic_top:system_inst|traffic_core:core|countdown[20]~120                                                                                                       ; 11      ;
+; traffic_top:system_inst|traffic_core:core|plan[0][4]~217                                                                                                          ; 11      ;
+; traffic_top:system_inst|traffic_core:core|stage~31                                                                                                                ; 11      ;
+; traffic_top:system_inst|traffic_core:core|LessThan18~4                                                                                                            ; 11      ;
+; traffic_top:system_inst|lpm_divide:Div0|lpm_divide_h1m:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_4|add_sub_cella[4]~43 ; 10      ;
+; traffic_top:system_inst|traffic_core:core|elapsed[0]~67                                                                                                           ; 10      ;
+; traffic_top:system_inst|traffic_core:core|remaining[1]~85                                                                                                         ; 10      ;
+; traffic_top:system_inst|traffic_core:core|elapsed[2]~64                                                                                                           ; 10      ;
+; traffic_top:system_inst|traffic_core:core|countdown[13]~108                                                                                                       ; 10      ;
+; traffic_top:system_inst|traffic_core:core|plan~225                                                                                                                ; 10      ;
+; traffic_top:system_inst|traffic_core:core|countdown[6]~129                                                                                                        ; 10      ;
+; traffic_top:system_inst|traffic_core:core|LessThan19~13                                                                                                           ; 10      ;
+; traffic_top:system_inst|lpm_divide:Div0|lpm_divide_h1m:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_d9c:add_sub_3|add_sub_cella[3]~31 ; 10      ;
+; traffic_top:system_inst|traffic_core:core|Equal0~1                                                                                                                ; 10      ;
+; traffic_top:system_inst|traffic_core:core|green[3]~11                                                                                                             ; 10      ;
+; traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_d9c:add_sub_3|add_sub_cella[3]~31 ; 9       ;
+; traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_4|add_sub_cella[4]~43 ; 9       ;
+; traffic_top:system_inst|digit[2]~11                                                                                                                               ; 9       ;
+; traffic_top:system_inst|traffic_core:core|countdown[27]~149                                                                                                       ; 9       ;
+; traffic_top:system_inst|traffic_core:core|normal_next[1]~16                                                                                                       ; 9       ;
+; traffic_top:system_inst|traffic_core:core|emergency_active~10                                                                                                     ; 9       ;
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------+---------+
+
+
++------------------------------------------------------------------------------------------------------+
+; Peripheral Signals                                                                                   ;
++-------------------+---------+---------------+-----------------+---------------------------+----------+
+; Peripheral Signal ; Source  ; Usage         ; Dedicated Clock ; Peripheral Control Signal ; Polarity ;
++-------------------+---------+---------------+-----------------+---------------------------+----------+
+; display_enable~2  ; LC1_F19 ; Output enable ; no              ; yes                       ; +ve      ;
++-------------------+---------+---------------+-----------------+---------------------------+----------+
+
+
++-------------------------------------------+
+; LAB                                       ;
++--------------------------+----------------+
+; Number of Logic Elements ; Number of LABs ;
++--------------------------+----------------+
+; 0                        ; 4              ;
+; 1                        ; 2              ;
+; 2                        ; 4              ;
+; 3                        ; 0              ;
+; 4                        ; 5              ;
+; 5                        ; 6              ;
+; 6                        ; 9              ;
+; 7                        ; 15             ;
+; 8                        ; 99             ;
++--------------------------+----------------+
+
+
++----------------------------------------------+
+; Local Routing Interconnect                   ;
++-----------------------------+----------------+
+; Local Routing Interconnects ; Number of LABs ;
++-----------------------------+----------------+
+; 0                           ; 39             ;
+; 1                           ; 16             ;
+; 2                           ; 6              ;
+; 3                           ; 13             ;
+; 4                           ; 17             ;
+; 5                           ; 22             ;
+; 6                           ; 25             ;
+; 7                           ; 5              ;
+; 8                           ; 1              ;
++-----------------------------+----------------+
+
+
++---------------------------------------------+
+; LAB External Interconnect                   ;
++----------------------------+----------------+
+; LAB External Interconnects ; Number of LABs ;
++----------------------------+----------------+
+; 0 - 1                      ; 14             ;
+; 2 - 3                      ; 4              ;
+; 4 - 5                      ; 19             ;
+; 6 - 7                      ; 15             ;
+; 8 - 9                      ; 17             ;
+; 10 - 11                    ; 36             ;
+; 12 - 13                    ; 16             ;
+; 14 - 15                    ; 13             ;
+; 16 - 17                    ; 4              ;
+; 18 - 19                    ; 5              ;
+; 20 - 21                    ; 1              ;
++----------------------------+----------------+
+
+
++------------------------------------------------------------------------------------------+
+; Row Interconnect                                                                         ;
++-------+---------------------+-----------------------------+------------------------------+
+; Row   ; Interconnect Used   ; Left Half Interconnect Used ; Right Half Interconnect Used ;
++-------+---------------------+-----------------------------+------------------------------+
+;  A    ;  80 / 96 ( 83 % )   ;  37 / 48 ( 77 % )           ;  36 / 48 ( 75 % )            ;
+;  B    ;  83 / 96 ( 86 % )   ;  43 / 48 ( 90 % )           ;  46 / 48 ( 96 % )            ;
+;  C    ;  70 / 96 ( 73 % )   ;  48 / 48 ( 100 % )          ;  43 / 48 ( 90 % )            ;
+;  D    ;  30 / 96 ( 31 % )   ;  30 / 48 ( 63 % )           ;  33 / 48 ( 69 % )            ;
+;  E    ;  61 / 96 ( 64 % )   ;  20 / 48 ( 42 % )           ;  40 / 48 ( 83 % )            ;
+;  F    ;  38 / 96 ( 40 % )   ;  38 / 48 ( 79 % )           ;  38 / 48 ( 79 % )            ;
+; Total ;  362 / 576 ( 63 % ) ;  216 / 288 ( 75 % )         ;  236 / 288 ( 82 % )          ;
++-------+---------------------+-----------------------------+------------------------------+
+
+
++-----------------------------+
+; LAB Column Interconnect     ;
++-------+---------------------+
+; Col.  ; Interconnect Used   ;
++-------+---------------------+
+; 1     ;  13 / 24 ( 54 % )   ;
+; 2     ;  6 / 24 ( 25 % )    ;
+; 3     ;  13 / 24 ( 54 % )   ;
+; 4     ;  13 / 24 ( 54 % )   ;
+; 5     ;  5 / 24 ( 21 % )    ;
+; 6     ;  8 / 24 ( 33 % )    ;
+; 7     ;  11 / 24 ( 46 % )   ;
+; 8     ;  6 / 24 ( 25 % )    ;
+; 9     ;  7 / 24 ( 29 % )    ;
+; 10    ;  7 / 24 ( 29 % )    ;
+; 11    ;  9 / 24 ( 38 % )    ;
+; 12    ;  11 / 24 ( 46 % )   ;
+; 13    ;  12 / 24 ( 50 % )   ;
+; 14    ;  11 / 24 ( 46 % )   ;
+; 15    ;  14 / 24 ( 58 % )   ;
+; 16    ;  7 / 24 ( 29 % )    ;
+; 17    ;  13 / 24 ( 54 % )   ;
+; 18    ;  10 / 24 ( 42 % )   ;
+; 19    ;  18 / 24 ( 75 % )   ;
+; 20    ;  10 / 24 ( 42 % )   ;
+; 21    ;  7 / 24 ( 29 % )    ;
+; 22    ;  6 / 24 ( 25 % )    ;
+; 23    ;  8 / 24 ( 33 % )    ;
+; 24    ;  10 / 24 ( 42 % )   ;
+; Total ;  235 / 576 ( 41 % ) ;
++-------+---------------------+
+
+
++---------------------------+
+; LAB Column Interconnect   ;
++-------+-------------------+
+; Col.  ; Interconnect Used ;
++-------+-------------------+
+; 1     ;  0 / 24 ( 0 % )   ;
+; Total ;  0 / 24 ( 0 % )   ;
++-------+-------------------+
+
+
++---------------------------------------------------------------------------+
+; Fitter Resource Usage Summary                                             ;
++-----------------------------------+---------------------------------------+
+; Resource                          ; Usage                                 ;
++-----------------------------------+---------------------------------------+
+; Total logic elements              ; 1,011 / 1,152 ( 88 % )                ;
+; Registers                         ; 220 / 1,152 ( 19 % )                  ;
+; Logic elements in carry chains    ; 340                                   ;
+; User inserted logic elements      ; 0                                     ;
+; I/O pins                          ; 49 / 102 ( 48 % )                     ;
+;     -- Clock pins                 ; 2                                     ;
+;     -- Dedicated input pins       ; 5 / 4 ( 125 % )                       ;
+; Global signals                    ; 1                                     ;
+; EABs                              ; 0 / 6 ( 0 % )                         ;
+; Total memory bits                 ; 0 / 12,288 ( 0 % )                    ;
+; Total RAM block bits              ; 0 / 12,288 ( 0 % )                    ;
+; Maximum fan-out node              ; clk                                   ;
+; Maximum fan-out                   ; 220                                   ;
+; Highest non-global fan-out signal ; traffic_top:system_inst|reset_pipe[1] ;
+; Highest non-global fan-out        ; 147                                   ;
+; Total fan-out                     ; 3317                                  ;
+; Average fan-out                   ; 3.13                                  ;
++-----------------------------------+---------------------------------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fitter Resource Utilization by Entity                                                                                                                                                                                                                                                                                                                             ;
++----------------------------------------------+-------------+--------------+-------------+------+--------------+-------------------+------------------+-----------------+------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------+
+; Compilation Hierarchy Node                   ; Logic Cells ; LC Registers ; Memory Bits ; Pins ; LUT-Only LCs ; Register-Only LCs ; LUT/Register LCs ; Carry Chain LCs ; Packed LCs ; Full Hierarchy Name                                                                                                                                          ; Library Name ;
++----------------------------------------------+-------------+--------------+-------------+------+--------------+-------------------+------------------+-----------------+------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------+
+; |traffic_board                               ; 1011 (20)   ; 220          ; 0           ; 49   ; 791 (20)     ; 3 (0)             ; 217 (0)          ; 340 (0)         ; 0 (0)      ; |traffic_board                                                                                                                                               ; work         ;
+;    |lpm_counter:heartbeat_rtl_1|             ; 23 (0)      ; 23           ; 0           ; 0    ; 0 (0)        ; 0 (0)             ; 23 (0)           ; 23 (0)          ; 0 (0)      ; |traffic_board|lpm_counter:heartbeat_rtl_1                                                                                                                   ; work         ;
+;       |alt_counter_f10ke:wysi_counter|       ; 23 (23)     ; 23           ; 0           ; 0    ; 0 (0)        ; 0 (0)             ; 23 (23)          ; 23 (23)         ; 0 (0)      ; |traffic_board|lpm_counter:heartbeat_rtl_1|alt_counter_f10ke:wysi_counter                                                                                    ; work         ;
+;    |traffic_top:system_inst|                 ; 968 (139)   ; 197          ; 0           ; 0    ; 771 (125)    ; 3 (1)             ; 194 (13)         ; 317 (1)         ; 0 (0)      ; |traffic_board|traffic_top:system_inst                                                                                                                       ; work         ;
+;       |input_filter:filter|                  ; 210 (149)   ; 109          ; 0           ; 0    ; 101 (53)     ; 0 (0)             ; 109 (96)         ; 61 (0)          ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter                                                                                                   ; work         ;
+;          |lpm_add_sub:Add10|                 ; 4 (0)       ; 0            ; 0           ; 0    ; 4 (0)        ; 0 (0)             ; 0 (0)            ; 4 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add10                                                                                 ; work         ;
+;             |addcore:adder|                  ; 4 (1)       ; 0            ; 0           ; 0    ; 4 (1)        ; 0 (0)             ; 0 (0)            ; 4 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add10|addcore:adder                                                                   ; work         ;
+;                |a_csnbuffer:result_node|     ; 3 (3)       ; 0            ; 0           ; 0    ; 3 (3)        ; 0 (0)             ; 0 (0)            ; 3 (3)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add10|addcore:adder|a_csnbuffer:result_node                                           ; work         ;
+;          |lpm_add_sub:Add11|                 ; 4 (0)       ; 0            ; 0           ; 0    ; 4 (0)        ; 0 (0)             ; 0 (0)            ; 4 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add11                                                                                 ; work         ;
+;             |addcore:adder|                  ; 4 (1)       ; 0            ; 0           ; 0    ; 4 (1)        ; 0 (0)             ; 0 (0)            ; 4 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add11|addcore:adder                                                                   ; work         ;
+;                |a_csnbuffer:result_node|     ; 3 (3)       ; 0            ; 0           ; 0    ; 3 (3)        ; 0 (0)             ; 0 (0)            ; 3 (3)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add11|addcore:adder|a_csnbuffer:result_node                                           ; work         ;
+;          |lpm_add_sub:Add12|                 ; 4 (0)       ; 0            ; 0           ; 0    ; 4 (0)        ; 0 (0)             ; 0 (0)            ; 4 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add12                                                                                 ; work         ;
+;             |addcore:adder|                  ; 4 (1)       ; 0            ; 0           ; 0    ; 4 (1)        ; 0 (0)             ; 0 (0)            ; 4 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add12|addcore:adder                                                                   ; work         ;
+;                |a_csnbuffer:result_node|     ; 3 (3)       ; 0            ; 0           ; 0    ; 3 (3)        ; 0 (0)             ; 0 (0)            ; 3 (3)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add12|addcore:adder|a_csnbuffer:result_node                                           ; work         ;
+;          |lpm_add_sub:Add1|                  ; 4 (0)       ; 0            ; 0           ; 0    ; 4 (0)        ; 0 (0)             ; 0 (0)            ; 4 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add1                                                                                  ; work         ;
+;             |addcore:adder|                  ; 4 (1)       ; 0            ; 0           ; 0    ; 4 (1)        ; 0 (0)             ; 0 (0)            ; 4 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add1|addcore:adder                                                                    ; work         ;
+;                |a_csnbuffer:result_node|     ; 3 (3)       ; 0            ; 0           ; 0    ; 3 (3)        ; 0 (0)             ; 0 (0)            ; 3 (3)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add1|addcore:adder|a_csnbuffer:result_node                                            ; work         ;
+;          |lpm_add_sub:Add2|                  ; 4 (0)       ; 0            ; 0           ; 0    ; 4 (0)        ; 0 (0)             ; 0 (0)            ; 4 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add2                                                                                  ; work         ;
+;             |addcore:adder|                  ; 4 (1)       ; 0            ; 0           ; 0    ; 4 (1)        ; 0 (0)             ; 0 (0)            ; 4 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add2|addcore:adder                                                                    ; work         ;
+;                |a_csnbuffer:result_node|     ; 3 (3)       ; 0            ; 0           ; 0    ; 3 (3)        ; 0 (0)             ; 0 (0)            ; 3 (3)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add2|addcore:adder|a_csnbuffer:result_node                                            ; work         ;
+;          |lpm_add_sub:Add3|                  ; 4 (0)       ; 0            ; 0           ; 0    ; 4 (0)        ; 0 (0)             ; 0 (0)            ; 4 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add3                                                                                  ; work         ;
+;             |addcore:adder|                  ; 4 (1)       ; 0            ; 0           ; 0    ; 4 (1)        ; 0 (0)             ; 0 (0)            ; 4 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add3|addcore:adder                                                                    ; work         ;
+;                |a_csnbuffer:result_node|     ; 3 (3)       ; 0            ; 0           ; 0    ; 3 (3)        ; 0 (0)             ; 0 (0)            ; 3 (3)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add3|addcore:adder|a_csnbuffer:result_node                                            ; work         ;
+;          |lpm_add_sub:Add4|                  ; 4 (0)       ; 0            ; 0           ; 0    ; 4 (0)        ; 0 (0)             ; 0 (0)            ; 4 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add4                                                                                  ; work         ;
+;             |addcore:adder|                  ; 4 (1)       ; 0            ; 0           ; 0    ; 4 (1)        ; 0 (0)             ; 0 (0)            ; 4 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add4|addcore:adder                                                                    ; work         ;
+;                |a_csnbuffer:result_node|     ; 3 (3)       ; 0            ; 0           ; 0    ; 3 (3)        ; 0 (0)             ; 0 (0)            ; 3 (3)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add4|addcore:adder|a_csnbuffer:result_node                                            ; work         ;
+;          |lpm_add_sub:Add5|                  ; 4 (0)       ; 0            ; 0           ; 0    ; 4 (0)        ; 0 (0)             ; 0 (0)            ; 4 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add5                                                                                  ; work         ;
+;             |addcore:adder|                  ; 4 (1)       ; 0            ; 0           ; 0    ; 4 (1)        ; 0 (0)             ; 0 (0)            ; 4 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add5|addcore:adder                                                                    ; work         ;
+;                |a_csnbuffer:result_node|     ; 3 (3)       ; 0            ; 0           ; 0    ; 3 (3)        ; 0 (0)             ; 0 (0)            ; 3 (3)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add5|addcore:adder|a_csnbuffer:result_node                                            ; work         ;
+;          |lpm_add_sub:Add6|                  ; 4 (0)       ; 0            ; 0           ; 0    ; 4 (0)        ; 0 (0)             ; 0 (0)            ; 4 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add6                                                                                  ; work         ;
+;             |addcore:adder|                  ; 4 (1)       ; 0            ; 0           ; 0    ; 4 (1)        ; 0 (0)             ; 0 (0)            ; 4 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add6|addcore:adder                                                                    ; work         ;
+;                |a_csnbuffer:result_node|     ; 3 (3)       ; 0            ; 0           ; 0    ; 3 (3)        ; 0 (0)             ; 0 (0)            ; 3 (3)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add6|addcore:adder|a_csnbuffer:result_node                                            ; work         ;
+;          |lpm_add_sub:Add7|                  ; 4 (0)       ; 0            ; 0           ; 0    ; 4 (0)        ; 0 (0)             ; 0 (0)            ; 4 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add7                                                                                  ; work         ;
+;             |addcore:adder|                  ; 4 (1)       ; 0            ; 0           ; 0    ; 4 (1)        ; 0 (0)             ; 0 (0)            ; 4 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add7|addcore:adder                                                                    ; work         ;
+;                |a_csnbuffer:result_node|     ; 3 (3)       ; 0            ; 0           ; 0    ; 3 (3)        ; 0 (0)             ; 0 (0)            ; 3 (3)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add7|addcore:adder|a_csnbuffer:result_node                                            ; work         ;
+;          |lpm_add_sub:Add8|                  ; 4 (0)       ; 0            ; 0           ; 0    ; 4 (0)        ; 0 (0)             ; 0 (0)            ; 4 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add8                                                                                  ; work         ;
+;             |addcore:adder|                  ; 4 (1)       ; 0            ; 0           ; 0    ; 4 (1)        ; 0 (0)             ; 0 (0)            ; 4 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add8|addcore:adder                                                                    ; work         ;
+;                |a_csnbuffer:result_node|     ; 3 (3)       ; 0            ; 0           ; 0    ; 3 (3)        ; 0 (0)             ; 0 (0)            ; 3 (3)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add8|addcore:adder|a_csnbuffer:result_node                                            ; work         ;
+;          |lpm_add_sub:Add9|                  ; 4 (0)       ; 0            ; 0           ; 0    ; 4 (0)        ; 0 (0)             ; 0 (0)            ; 4 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add9                                                                                  ; work         ;
+;             |addcore:adder|                  ; 4 (1)       ; 0            ; 0           ; 0    ; 4 (1)        ; 0 (0)             ; 0 (0)            ; 4 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add9|addcore:adder                                                                    ; work         ;
+;                |a_csnbuffer:result_node|     ; 3 (3)       ; 0            ; 0           ; 0    ; 3 (3)        ; 0 (0)             ; 0 (0)            ; 3 (3)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add9|addcore:adder|a_csnbuffer:result_node                                            ; work         ;
+;          |lpm_counter:sample_count_rtl_2|    ; 13 (0)      ; 13           ; 0           ; 0    ; 0 (0)        ; 0 (0)             ; 13 (0)           ; 13 (0)          ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_counter:sample_count_rtl_2                                                                    ; work         ;
+;             |alt_counter_f10ke:wysi_counter| ; 13 (13)     ; 13           ; 0           ; 0    ; 0 (0)        ; 0 (0)             ; 13 (13)          ; 13 (13)         ; 0 (0)      ; |traffic_board|traffic_top:system_inst|input_filter:filter|lpm_counter:sample_count_rtl_2|alt_counter_f10ke:wysi_counter                                     ; work         ;
+;       |lpm_counter:scan_count_rtl_3|         ; 13 (0)      ; 13           ; 0           ; 0    ; 0 (0)        ; 0 (0)             ; 13 (0)           ; 13 (0)          ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_counter:scan_count_rtl_3                                                                                          ; work         ;
+;          |alt_counter_f10ke:wysi_counter|    ; 13 (13)     ; 13           ; 0           ; 0    ; 0 (0)        ; 0 (0)             ; 13 (13)          ; 13 (13)         ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_counter:scan_count_rtl_3|alt_counter_f10ke:wysi_counter                                                           ; work         ;
+;       |lpm_counter:second_count_rtl_0|       ; 23 (0)      ; 23           ; 0           ; 0    ; 0 (0)        ; 0 (0)             ; 23 (0)           ; 23 (0)          ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_counter:second_count_rtl_0                                                                                        ; work         ;
+;          |alt_counter_f10ke:wysi_counter|    ; 23 (23)     ; 23           ; 0           ; 0    ; 0 (0)        ; 0 (0)             ; 23 (23)          ; 23 (23)         ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_counter:second_count_rtl_0|alt_counter_f10ke:wysi_counter                                                         ; work         ;
+;       |lpm_divide:Div0|                      ; 36 (0)      ; 0            ; 0           ; 0    ; 36 (0)       ; 0 (0)             ; 0 (0)            ; 18 (0)          ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_divide:Div0                                                                                                       ; work         ;
+;          |lpm_divide_h1m:auto_generated|     ; 36 (0)      ; 0            ; 0           ; 0    ; 36 (0)       ; 0 (0)             ; 0 (0)            ; 18 (0)          ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_divide:Div0|lpm_divide_h1m:auto_generated                                                                         ; work         ;
+;             |sign_div_unsign_6kh:divider|    ; 36 (0)      ; 0            ; 0           ; 0    ; 36 (0)       ; 0 (0)             ; 0 (0)            ; 18 (0)          ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_divide:Div0|lpm_divide_h1m:auto_generated|sign_div_unsign_6kh:divider                                             ; work         ;
+;                |alt_u_div_eke:divider|       ; 36 (18)     ; 0            ; 0           ; 0    ; 36 (18)      ; 0 (0)             ; 0 (0)            ; 18 (0)          ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_divide:Div0|lpm_divide_h1m:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider                       ; work         ;
+;                   |add_sub_d9c:add_sub_3|    ; 4 (4)       ; 0            ; 0           ; 0    ; 4 (4)        ; 0 (0)             ; 0 (0)            ; 4 (4)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_divide:Div0|lpm_divide_h1m:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_d9c:add_sub_3 ; work         ;
+;                   |add_sub_e9c:add_sub_4|    ; 5 (5)       ; 0            ; 0           ; 0    ; 5 (5)        ; 0 (0)             ; 0 (0)            ; 5 (5)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_divide:Div0|lpm_divide_h1m:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_4 ; work         ;
+;                   |add_sub_e9c:add_sub_5|    ; 5 (5)       ; 0            ; 0           ; 0    ; 5 (5)        ; 0 (0)             ; 0 (0)            ; 5 (5)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_divide:Div0|lpm_divide_h1m:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_5 ; work         ;
+;                   |add_sub_e9c:add_sub_6|    ; 4 (4)       ; 0            ; 0           ; 0    ; 4 (4)        ; 0 (0)             ; 0 (0)            ; 4 (4)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_divide:Div0|lpm_divide_h1m:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_6 ; work         ;
+;       |lpm_divide:Mod0|                      ; 37 (0)      ; 0            ; 0           ; 0    ; 37 (0)       ; 0 (0)             ; 0 (0)            ; 19 (0)          ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_divide:Mod0                                                                                                       ; work         ;
+;          |lpm_divide_kpl:auto_generated|     ; 37 (0)      ; 0            ; 0           ; 0    ; 37 (0)       ; 0 (0)             ; 0 (0)            ; 19 (0)          ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated                                                                         ; work         ;
+;             |sign_div_unsign_6kh:divider|    ; 37 (0)      ; 0            ; 0           ; 0    ; 37 (0)       ; 0 (0)             ; 0 (0)            ; 19 (0)          ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider                                             ; work         ;
+;                |alt_u_div_eke:divider|       ; 37 (18)     ; 0            ; 0           ; 0    ; 37 (18)      ; 0 (0)             ; 0 (0)            ; 19 (0)          ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider                       ; work         ;
+;                   |add_sub_d9c:add_sub_3|    ; 4 (4)       ; 0            ; 0           ; 0    ; 4 (4)        ; 0 (0)             ; 0 (0)            ; 4 (4)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_d9c:add_sub_3 ; work         ;
+;                   |add_sub_e9c:add_sub_4|    ; 5 (5)       ; 0            ; 0           ; 0    ; 5 (5)        ; 0 (0)             ; 0 (0)            ; 5 (5)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_4 ; work         ;
+;                   |add_sub_e9c:add_sub_5|    ; 5 (5)       ; 0            ; 0           ; 0    ; 5 (5)        ; 0 (0)             ; 0 (0)            ; 5 (5)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_5 ; work         ;
+;                   |add_sub_e9c:add_sub_6|    ; 5 (5)       ; 0            ; 0           ; 0    ; 5 (5)        ; 0 (0)             ; 0 (0)            ; 5 (5)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_6 ; work         ;
+;       |traffic_core:core|                    ; 510 (292)   ; 38           ; 0           ; 0    ; 472 (254)    ; 2 (2)             ; 36 (36)          ; 182 (0)         ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core                                                                                                     ; work         ;
+;          |lpm_add_sub:Add0|                  ; 12 (0)      ; 0            ; 0           ; 0    ; 12 (0)       ; 0 (0)             ; 0 (0)            ; 0 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0                                                                                    ; work         ;
+;             |addcore:adder|                  ; 12 (0)      ; 0            ; 0           ; 0    ; 12 (0)       ; 0 (0)             ; 0 (0)            ; 0 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder                                                                      ; work         ;
+;                |a_csnbuffer:result_node|     ; 12 (12)     ; 0            ; 0           ; 0    ; 12 (12)      ; 0 (0)             ; 0 (0)            ; 0 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node                                              ; work         ;
+;          |lpm_add_sub:Add10|                 ; 6 (0)       ; 0            ; 0           ; 0    ; 6 (0)        ; 0 (0)             ; 0 (0)            ; 6 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add10                                                                                   ; work         ;
+;             |addcore:adder|                  ; 6 (1)       ; 0            ; 0           ; 0    ; 6 (1)        ; 0 (0)             ; 0 (0)            ; 6 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add10|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 5 (5)       ; 0            ; 0           ; 0    ; 5 (5)        ; 0 (0)             ; 0 (0)            ; 5 (5)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add10|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add11|                 ; 7 (0)       ; 0            ; 0           ; 0    ; 7 (0)        ; 0 (0)             ; 0 (0)            ; 7 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add11                                                                                   ; work         ;
+;             |addcore:adder|                  ; 7 (1)       ; 0            ; 0           ; 0    ; 7 (1)        ; 0 (0)             ; 0 (0)            ; 7 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add11|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 6 (6)       ; 0            ; 0           ; 0    ; 6 (6)        ; 0 (0)             ; 0 (0)            ; 6 (6)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add11|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add12|                 ; 8 (0)       ; 0            ; 0           ; 0    ; 8 (0)        ; 0 (0)             ; 0 (0)            ; 8 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add12                                                                                   ; work         ;
+;             |addcore:adder|                  ; 8 (1)       ; 0            ; 0           ; 0    ; 8 (1)        ; 0 (0)             ; 0 (0)            ; 8 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add12|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 7 (7)       ; 0            ; 0           ; 0    ; 7 (7)        ; 0 (0)             ; 0 (0)            ; 7 (7)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add12|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add13|                 ; 8 (0)       ; 0            ; 0           ; 0    ; 8 (0)        ; 0 (0)             ; 0 (0)            ; 8 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add13                                                                                   ; work         ;
+;             |addcore:adder|                  ; 8 (1)       ; 0            ; 0           ; 0    ; 8 (1)        ; 0 (0)             ; 0 (0)            ; 8 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add13|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 7 (7)       ; 0            ; 0           ; 0    ; 7 (7)        ; 0 (0)             ; 0 (0)            ; 7 (7)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add13|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add14|                 ; 7 (0)       ; 0            ; 0           ; 0    ; 7 (0)        ; 0 (0)             ; 0 (0)            ; 7 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add14                                                                                   ; work         ;
+;             |addcore:adder|                  ; 7 (1)       ; 0            ; 0           ; 0    ; 7 (1)        ; 0 (0)             ; 0 (0)            ; 7 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add14|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 6 (6)       ; 0            ; 0           ; 0    ; 6 (6)        ; 0 (0)             ; 0 (0)            ; 6 (6)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add14|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add15|                 ; 6 (0)       ; 0            ; 0           ; 0    ; 6 (0)        ; 0 (0)             ; 0 (0)            ; 6 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add15                                                                                   ; work         ;
+;             |addcore:adder|                  ; 6 (1)       ; 0            ; 0           ; 0    ; 6 (1)        ; 0 (0)             ; 0 (0)            ; 6 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add15|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 5 (5)       ; 0            ; 0           ; 0    ; 5 (5)        ; 0 (0)             ; 0 (0)            ; 5 (5)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add15|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add16|                 ; 7 (0)       ; 0            ; 0           ; 0    ; 7 (0)        ; 0 (0)             ; 0 (0)            ; 7 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add16                                                                                   ; work         ;
+;             |addcore:adder|                  ; 7 (1)       ; 0            ; 0           ; 0    ; 7 (1)        ; 0 (0)             ; 0 (0)            ; 7 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add16|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 6 (6)       ; 0            ; 0           ; 0    ; 6 (6)        ; 0 (0)             ; 0 (0)            ; 6 (6)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add16|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add17|                 ; 8 (0)       ; 0            ; 0           ; 0    ; 8 (0)        ; 0 (0)             ; 0 (0)            ; 8 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add17                                                                                   ; work         ;
+;             |addcore:adder|                  ; 8 (1)       ; 0            ; 0           ; 0    ; 8 (1)        ; 0 (0)             ; 0 (0)            ; 8 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add17|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 7 (7)       ; 0            ; 0           ; 0    ; 7 (7)        ; 0 (0)             ; 0 (0)            ; 7 (7)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add17|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add18|                 ; 8 (0)       ; 0            ; 0           ; 0    ; 8 (0)        ; 0 (0)             ; 0 (0)            ; 8 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add18                                                                                   ; work         ;
+;             |addcore:adder|                  ; 8 (1)       ; 0            ; 0           ; 0    ; 8 (1)        ; 0 (0)             ; 0 (0)            ; 8 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add18|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 7 (7)       ; 0            ; 0           ; 0    ; 7 (7)        ; 0 (0)             ; 0 (0)            ; 7 (7)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add18|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add19|                 ; 8 (0)       ; 0            ; 0           ; 0    ; 8 (0)        ; 0 (0)             ; 0 (0)            ; 8 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add19                                                                                   ; work         ;
+;             |addcore:adder|                  ; 8 (1)       ; 0            ; 0           ; 0    ; 8 (1)        ; 0 (0)             ; 0 (0)            ; 8 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add19|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 7 (7)       ; 0            ; 0           ; 0    ; 7 (7)        ; 0 (0)             ; 0 (0)            ; 7 (7)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add19|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add20|                 ; 7 (0)       ; 0            ; 0           ; 0    ; 7 (0)        ; 0 (0)             ; 0 (0)            ; 7 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add20                                                                                   ; work         ;
+;             |addcore:adder|                  ; 7 (1)       ; 0            ; 0           ; 0    ; 7 (1)        ; 0 (0)             ; 0 (0)            ; 7 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add20|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 6 (6)       ; 0            ; 0           ; 0    ; 6 (6)        ; 0 (0)             ; 0 (0)            ; 6 (6)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add20|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add21|                 ; 6 (0)       ; 0            ; 0           ; 0    ; 6 (0)        ; 0 (0)             ; 0 (0)            ; 6 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add21                                                                                   ; work         ;
+;             |addcore:adder|                  ; 6 (1)       ; 0            ; 0           ; 0    ; 6 (1)        ; 0 (0)             ; 0 (0)            ; 6 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add21|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 5 (5)       ; 0            ; 0           ; 0    ; 5 (5)        ; 0 (0)             ; 0 (0)            ; 5 (5)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add21|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add22|                 ; 7 (0)       ; 0            ; 0           ; 0    ; 7 (0)        ; 0 (0)             ; 0 (0)            ; 7 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add22                                                                                   ; work         ;
+;             |addcore:adder|                  ; 7 (1)       ; 0            ; 0           ; 0    ; 7 (1)        ; 0 (0)             ; 0 (0)            ; 7 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add22|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 6 (6)       ; 0            ; 0           ; 0    ; 6 (6)        ; 0 (0)             ; 0 (0)            ; 6 (6)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add22|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add25|                 ; 8 (0)       ; 0            ; 0           ; 0    ; 8 (0)        ; 0 (0)             ; 0 (0)            ; 0 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25                                                                                   ; work         ;
+;             |addcore:adder|                  ; 8 (0)       ; 0            ; 0           ; 0    ; 8 (0)        ; 0 (0)             ; 0 (0)            ; 0 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 8 (8)       ; 0            ; 0           ; 0    ; 8 (8)        ; 0 (0)             ; 0 (0)            ; 0 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add26|                 ; 16 (0)      ; 0            ; 0           ; 0    ; 16 (0)       ; 0 (0)             ; 0 (0)            ; 0 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26                                                                                   ; work         ;
+;             |addcore:adder|                  ; 16 (0)      ; 0            ; 0           ; 0    ; 16 (0)       ; 0 (0)             ; 0 (0)            ; 0 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 16 (16)     ; 0            ; 0           ; 0    ; 16 (16)      ; 0 (0)             ; 0 (0)            ; 0 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add27|                 ; 8 (0)       ; 0            ; 0           ; 0    ; 8 (0)        ; 0 (0)             ; 0 (0)            ; 8 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add27                                                                                   ; work         ;
+;             |addcore:adder|                  ; 8 (1)       ; 0            ; 0           ; 0    ; 8 (1)        ; 0 (0)             ; 0 (0)            ; 8 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add27|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 7 (7)       ; 0            ; 0           ; 0    ; 7 (7)        ; 0 (0)             ; 0 (0)            ; 7 (7)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add27|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add28|                 ; 8 (0)       ; 0            ; 0           ; 0    ; 8 (0)        ; 0 (0)             ; 0 (0)            ; 8 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add28                                                                                   ; work         ;
+;             |addcore:adder|                  ; 8 (1)       ; 0            ; 0           ; 0    ; 8 (1)        ; 0 (0)             ; 0 (0)            ; 8 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add28|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 7 (7)       ; 0            ; 0           ; 0    ; 7 (7)        ; 0 (0)             ; 0 (0)            ; 7 (7)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add28|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add29|                 ; 8 (0)       ; 0            ; 0           ; 0    ; 8 (0)        ; 0 (0)             ; 0 (0)            ; 8 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add29                                                                                   ; work         ;
+;             |addcore:adder|                  ; 8 (1)       ; 0            ; 0           ; 0    ; 8 (1)        ; 0 (0)             ; 0 (0)            ; 8 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add29|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 7 (7)       ; 0            ; 0           ; 0    ; 7 (7)        ; 0 (0)             ; 0 (0)            ; 7 (7)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add29|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add2|                  ; 6 (0)       ; 0            ; 0           ; 0    ; 6 (0)        ; 0 (0)             ; 0 (0)            ; 6 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add2                                                                                    ; work         ;
+;             |addcore:adder|                  ; 6 (1)       ; 0            ; 0           ; 0    ; 6 (1)        ; 0 (0)             ; 0 (0)            ; 6 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add2|addcore:adder                                                                      ; work         ;
+;                |a_csnbuffer:result_node|     ; 5 (5)       ; 0            ; 0           ; 0    ; 5 (5)        ; 0 (0)             ; 0 (0)            ; 5 (5)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add2|addcore:adder|a_csnbuffer:result_node                                              ; work         ;
+;          |lpm_add_sub:Add30|                 ; 7 (0)       ; 0            ; 0           ; 0    ; 7 (0)        ; 0 (0)             ; 0 (0)            ; 7 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add30                                                                                   ; work         ;
+;             |addcore:adder|                  ; 7 (1)       ; 0            ; 0           ; 0    ; 7 (1)        ; 0 (0)             ; 0 (0)            ; 7 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add30|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 6 (6)       ; 0            ; 0           ; 0    ; 6 (6)        ; 0 (0)             ; 0 (0)            ; 6 (6)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add30|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add31|                 ; 8 (0)       ; 0            ; 0           ; 0    ; 8 (0)        ; 0 (0)             ; 0 (0)            ; 8 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add31                                                                                   ; work         ;
+;             |addcore:adder|                  ; 8 (1)       ; 0            ; 0           ; 0    ; 8 (1)        ; 0 (0)             ; 0 (0)            ; 8 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add31|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 7 (7)       ; 0            ; 0           ; 0    ; 7 (7)        ; 0 (0)             ; 0 (0)            ; 7 (7)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add31|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add32|                 ; 8 (0)       ; 0            ; 0           ; 0    ; 8 (0)        ; 0 (0)             ; 0 (0)            ; 8 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add32                                                                                   ; work         ;
+;             |addcore:adder|                  ; 8 (1)       ; 0            ; 0           ; 0    ; 8 (1)        ; 0 (0)             ; 0 (0)            ; 8 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add32|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 7 (7)       ; 0            ; 0           ; 0    ; 7 (7)        ; 0 (0)             ; 0 (0)            ; 7 (7)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add32|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add33|                 ; 6 (0)       ; 0            ; 0           ; 0    ; 6 (0)        ; 0 (0)             ; 0 (0)            ; 6 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add33                                                                                   ; work         ;
+;             |addcore:adder|                  ; 6 (1)       ; 0            ; 0           ; 0    ; 6 (1)        ; 0 (0)             ; 0 (0)            ; 6 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add33|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 5 (5)       ; 0            ; 0           ; 0    ; 5 (5)        ; 0 (0)             ; 0 (0)            ; 5 (5)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add33|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add34|                 ; 8 (0)       ; 0            ; 0           ; 0    ; 8 (0)        ; 0 (0)             ; 0 (0)            ; 8 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add34                                                                                   ; work         ;
+;             |addcore:adder|                  ; 8 (1)       ; 0            ; 0           ; 0    ; 8 (1)        ; 0 (0)             ; 0 (0)            ; 8 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add34|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 7 (7)       ; 0            ; 0           ; 0    ; 7 (7)        ; 0 (0)             ; 0 (0)            ; 7 (7)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add34|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add35|                 ; 7 (0)       ; 0            ; 0           ; 0    ; 7 (0)        ; 0 (0)             ; 0 (0)            ; 7 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add35                                                                                   ; work         ;
+;             |addcore:adder|                  ; 7 (1)       ; 0            ; 0           ; 0    ; 7 (1)        ; 0 (0)             ; 0 (0)            ; 7 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add35|addcore:adder                                                                     ; work         ;
+;                |a_csnbuffer:result_node|     ; 6 (6)       ; 0            ; 0           ; 0    ; 6 (6)        ; 0 (0)             ; 0 (0)            ; 6 (6)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add35|addcore:adder|a_csnbuffer:result_node                                             ; work         ;
+;          |lpm_add_sub:Add8|                  ; 8 (0)       ; 0            ; 0           ; 0    ; 8 (0)        ; 0 (0)             ; 0 (0)            ; 8 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add8                                                                                    ; work         ;
+;             |addcore:adder|                  ; 8 (1)       ; 0            ; 0           ; 0    ; 8 (1)        ; 0 (0)             ; 0 (0)            ; 8 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add8|addcore:adder                                                                      ; work         ;
+;                |a_csnbuffer:result_node|     ; 7 (7)       ; 0            ; 0           ; 0    ; 7 (7)        ; 0 (0)             ; 0 (0)            ; 7 (7)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add8|addcore:adder|a_csnbuffer:result_node                                              ; work         ;
+;          |lpm_add_sub:Add9|                  ; 7 (0)       ; 0            ; 0           ; 0    ; 7 (0)        ; 0 (0)             ; 0 (0)            ; 7 (0)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add9                                                                                    ; work         ;
+;             |addcore:adder|                  ; 7 (1)       ; 0            ; 0           ; 0    ; 7 (1)        ; 0 (0)             ; 0 (0)            ; 7 (1)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add9|addcore:adder                                                                      ; work         ;
+;                |a_csnbuffer:result_node|     ; 6 (6)       ; 0            ; 0           ; 0    ; 6 (6)        ; 0 (0)             ; 0 (0)            ; 6 (6)           ; 0 (0)      ; |traffic_board|traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add9|addcore:adder|a_csnbuffer:result_node                                              ; work         ;
++----------------------------------------------+-------------+--------------+-------------+------+--------------+-------------------+------------------+-----------------+------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------+--------------+
+Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
+
+
++----------------------------------------------+
+; Delay Chain Summary                          ;
++---------------------+----------+-------------+
+; Name                ; Pin Type ; Pad to Core ;
++---------------------+----------+-------------+
+; emergency_keys[0]   ; Input    ; OFF         ;
+; emergency_keys[1]   ; Input    ; OFF         ;
+; reset_n             ; Input    ; OFF         ;
+; clk                 ; Input    ; OFF         ;
+; segment_invert      ; Input    ; OFF         ;
+; display_enable      ; Input    ; OFF         ;
+; digit_invert        ; Input    ; OFF         ;
+; left_display_switch ; Input    ; OFF         ;
+; adaptive_switch     ; Input    ; OFF         ;
+; demand_switches[2]  ; Input    ; OFF         ;
+; demand_switches[3]  ; Input    ; OFF         ;
+; demand_switches[6]  ; Input    ; OFF         ;
+; demand_switches[7]  ; Input    ; OFF         ;
+; demand_switches[1]  ; Input    ; OFF         ;
+; demand_switches[0]  ; Input    ; OFF         ;
+; demand_switches[4]  ; Input    ; OFF         ;
+; demand_switches[5]  ; Input    ; OFF         ;
+; leds[0]             ; Output   ; OFF         ;
+; leds[1]             ; Output   ; OFF         ;
+; leds[2]             ; Output   ; OFF         ;
+; leds[3]             ; Output   ; OFF         ;
+; leds[4]             ; Output   ; OFF         ;
+; leds[5]             ; Output   ; OFF         ;
+; leds[6]             ; Output   ; OFF         ;
+; leds[7]             ; Output   ; OFF         ;
+; leds[8]             ; Output   ; OFF         ;
+; leds[9]             ; Output   ; OFF         ;
+; leds[10]            ; Output   ; OFF         ;
+; leds[11]            ; Output   ; OFF         ;
+; segments[0]         ; Output   ; OFF         ;
+; segments[1]         ; Output   ; OFF         ;
+; segments[2]         ; Output   ; OFF         ;
+; segments[3]         ; Output   ; OFF         ;
+; segments[4]         ; Output   ; OFF         ;
+; segments[5]         ; Output   ; OFF         ;
+; segments[6]         ; Output   ; OFF         ;
+; segments[7]         ; Output   ; OFF         ;
+; digit_select[0]     ; Output   ; OFF         ;
+; digit_select[1]     ; Output   ; OFF         ;
+; digit_select[2]     ; Output   ; OFF         ;
+; digit_select[3]     ; Output   ; OFF         ;
+; digit_select[4]     ; Output   ; OFF         ;
+; digit_select[5]     ; Output   ; OFF         ;
+; digit_select[6]     ; Output   ; OFF         ;
+; digit_select[7]     ; Output   ; OFF         ;
+; debug_leds[0]       ; Output   ; OFF         ;
+; debug_leds[1]       ; Output   ; OFF         ;
+; debug_leds[2]       ; Output   ; OFF         ;
+; debug_leds[3]       ; Output   ; OFF         ;
++---------------------+----------+-------------+
+
+
++--------------+
+; Pin-Out File ;
++--------------+
+The pin-out file can be found in C:/Users/17412/Documents/Codex/2026-12-03/fpga-verilog-hdl/outputs/traffic_fpga/board_live/traffic_board.pin.
+
+
++-----------------+
+; Fitter Messages ;
++-----------------+
+Info: *******************************************************************
+Info: Running Quartus II Fitter
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Processing started: Thu Dec 03 16:10:04 2026
+Info: Command: quartus_fit --read_settings_files=off --write_settings_files=off traffic_board -c traffic_board
+Info: Parallel compilation is enabled and will use 4 of the 20 processors detected
+Info: Selected device EPF10K20TC144-3 for design "traffic_board"
+Info: Fitter is using the Classic Timing Analyzer
+Info: Detected fmax, tsu, tco, and/or tpd requirements -- optimizing circuit to achieve only the specified requirements
+Info: Inserted 7 logic cells in first fitting attempt
+Info: Started fitting attempt 1 on Thu Dec 03 2026 at 16:10:04
+Info: Started fitting attempt 2 on Thu Dec 03 2026 at 16:10:04
+Info: Fitter placement preparation operations beginning
+Info: Fitter placement preparation operations ending: elapsed time is 00:00:01
+Info: Fitter placement operations beginning
+Info: Fitter placement operations ending: elapsed time is 00:00:02
+Info: Fitter routing operations beginning
+Info: Fitter routing operations ending: elapsed time is 00:00:00
+Info: Quartus II Fitter was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 247 megabytes
+    Info: Processing ended: Thu Dec 03 16:10:09 2026
+    Info: Elapsed time: 00:00:05
+    Info: Total CPU time (on all processors): 00:00:05
+
+

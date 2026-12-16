@@ -1,0 +1,14 @@
+[
+  {
+    "Path": "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga\\board_diag\\board_diag.v",
+    "Hash": "DB077FCCA444FC748A4D3EF2FD35ED2E65C8D7607C3CDA851F18E7F842925D8F"
+  },
+  {
+    "Path": "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga\\board_diag\\board_diag.qsf",
+    "Hash": "3F3216AC58F797485CDC02D55513CCC9C606CEC87FF5413D8D739889D3E5BC44"
+  },
+  {
+    "Path": "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\outputs\\traffic_fpga\\board_diag\\build\\board_diag.sof",
+    "Hash": "232DCB6C9DA799D5770317C138CCDBEF37E8A178D158CC0EC725EDBAE5E673CD"
+  }
+]

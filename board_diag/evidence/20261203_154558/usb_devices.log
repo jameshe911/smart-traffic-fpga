@@ -1,0 +1,11 @@
+
+Status       : OK
+Class        : USB
+FriendlyName : USB-Blaster
+InstanceId   : USB\VID_09FB&PID_6001\8AQ6JW6O
+
+Status       : Error
+Class        : 
+FriendlyName : USB Serial Port
+InstanceId   : FTDIBUS\VID_09FB+PID_6001+8AQ6JW6OA\0000
+

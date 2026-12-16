@@ -1,0 +1,38 @@
+Info: *******************************************************************
+Info: Running Quartus II Shell
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Copyright (C) 1991-2009 Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, Altera MegaCore Function License 
+    Info: Agreement, or other applicable license agreement, including, 
+------------------------------------------------
+    Info: without limitation, that your use is for the sole purpose of 
+    Info: programming logic devices manufactured by Altera and sold by 
+ERROR: Can't create project: C:/Users/17412/OneDrive/文档/Codex/2026-12-03/fpga-verilog-hdl/outputs/traffic_fpga/board_live/traffic_board. Specify a legal project name.
+
+    while executing
+"project_new $project_name -revision $rev_name "
+    invoked from within
+"if { ![project_exists $project_name] } {
+	msg_vdebug "Creating Project: $project_name (Rev = $rev_name)" 
+	project_new $project_name -revision $rev_na..."
+    (file "e:/quartus/common/tcl/internal/qsh_flow.tcl" line 64)
+------------------------------------------------
+    Info: Altera or its authorized distributors.  Please refer to the 
+    Info: applicable agreement for further details.
+    Info: Processing started: Mon Dec 07 16:18:21 2026
+Info: Command: quartus_sh --flow compile traffic_board
+Info: Quartus(args): compile traffic_board
+Info: Project Name = C:/Users/17412/OneDrive/文档/Codex/2026-12-03/fpga-verilog-hdl/outputs/traffic_fpga/board_live/traffic_board
+Info: Revision Name = traffic_board
+Error: Evaluation of Tcl script e:/quartus/common/tcl/internal/qsh_flow.tcl unsuccessful
+Error: Quartus II Shell was unsuccessful. 1 error, 0 warnings
+    Error: Peak virtual memory: 106 megabytes
+    Error: Processing ended: Mon Dec 07 16:18:22 2026
+    Error: Elapsed time: 00:00:01
+    Error: Total CPU time (on all processors): 00:00:00

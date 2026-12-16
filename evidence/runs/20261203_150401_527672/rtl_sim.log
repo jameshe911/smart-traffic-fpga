@@ -1,0 +1,12 @@
+VCD info: dumpfile traffic_core.vcd opened for output.
+PASS normal cycle and exact countdown
+PASS full-cycle independent red countdown calendar
+PASS demand levels and cycle plan commitment
+PASS safe preemption simultaneous requests and normal resume
+PASS held request and reset during emergency
+PASS sustained requests and bounded urgent grant streak
+PASS deterministic stress
+ALL PASS checks=17911 ticks=2489
+../sim/tb_traffic_core.v:199: $finish called at 73556000 (1ps)
+ALL PASS top checks=2188 ticks=10
+../sim/tb_traffic_top.v:70: $finish called at 8666000 (1ps)

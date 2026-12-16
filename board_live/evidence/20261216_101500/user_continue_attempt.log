@@ -1,0 +1,2 @@
+2026-12-16T12:05:56 PnP=1 pgm_exit=0
+2026-12-16 12:05:56｜USB-Blaster 8AQ6JW6O 恢复在线，PnP 状态 OK。64 位 jtagconfig 识别 USB-Blaster [USB-0] 与 010200DD EPF10K20。沿用历史实测 traffic_board.sof 烧录成功，quartus_pgm 退出码 0，Configuration succeeded -- 1 device(s) configured，0 errors、0 warnings。本轮烧录通过 1 次、失败 0 次，硬件现象尚待用户确认；未重装驱动。

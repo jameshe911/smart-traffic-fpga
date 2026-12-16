@@ -1,0 +1,189 @@
+ -- Copyright (C) 1991-2009 Altera Corporation
+ -- Your use of Altera Corporation's design tools, logic functions 
+ -- and other software and tools, and its AMPP partner logic 
+ -- functions, and any output files from any of the foregoing 
+ -- (including device programming or simulation files), and any 
+ -- associated documentation or information are expressly subject 
+ -- to the terms and conditions of the Altera Program License 
+ -- Subscription Agreement, Altera MegaCore Function License 
+ -- Agreement, or other applicable license agreement, including, 
+ -- without limitation, that your use is for the sole purpose of 
+ -- programming logic devices manufactured by Altera and sold by 
+ -- Altera or its authorized distributors.  Please refer to the 
+ -- applicable agreement for further details.
+ -- 
+ -- This is a Quartus II output file. It is for reporting purposes only, and is
+ -- not intended for use as a Quartus II input file. This file cannot be used
+ -- to make Quartus II pin assignments - for instructions on how to make pin
+ -- assignments, please see Quartus II help.
+ ------------------------------------------------------------------------------
+
+
+
+ ------------------------------------------------------------------------------
+ -- NC         : No Connect. This pin has no internal connection to the device.
+ -- VCC_INT    : Dedicated power pin, which MUST be connected to VCC  (5.0V).
+ -- VCC_IO     : Dedicated power pin, which MUST be connected to VCC  (Refer to
+ --              the table below for voltage).
+ -- GND        : Dedicated ground pin, which MUST be connected to GND.
+ -- GND+       : Unused input. This pin should be connected to GND. It may also
+ --              be connected  to a  valid signal  on the board  (low, high, or
+ --              toggling)  if that signal is required for a different revision
+ --              of the design.
+ -- GND*       : Unused  I/O  pin.   This pin can either be left unconnected or
+ --              connected to GND.  Connecting this pin to GND will improve the
+ --              device's immunity to noise.
+ -- RESERVED_INPUT : Pin is tri-stated and should be connected to the board.
+ ------------------------------------------------------------------------------
+
+
+File Generation Date & Time: Thu Dec 03 15:46:01 2026
+Quartus II Version 9.0 Build 132 02/25/2009 SJ Full Version
+CHIP  "board_diag"  ASSIGNED TO AN: EPF10K20TC144-3
+
+Pin Name/Usage               : Location  : Dir.   : I/O Standard      : Voltage : I/O Bank  : User Assignment
+-------------------------------------------------------------------------------------------------------------
+TCK                          : 1         : input  :                   :         :           :                
+CONF_DONE                    : 2         : bidir  :                   :         :           :                
+nCEO                         : 3         : output :                   :         :           :                
+TDO                          : 4         : output :                   :         :           :                
+VCC_IO                       : 5         : power  :                   : 5.0V    :           :                
+VCC_INT                      : 6         : power  :                   : 5.0V    :           :                
+RESERVED_INPUT               : 7         :        :                   :         :           :                
+RESERVED_INPUT               : 8         :        :                   :         :           :                
+RESERVED_INPUT               : 9         :        :                   :         :           :                
+RESERVED_INPUT               : 10        :        :                   :         :           :                
+RESERVED_INPUT               : 11        :        :                   :         :           :                
+RESERVED_INPUT               : 12        :        :                   :         :           :                
+RESERVED_INPUT               : 13        :        :                   :         :           :                
+RESERVED_INPUT               : 14        :        :                   :         :           :                
+GND_IO                       : 15        : gnd    :                   :         :           :                
+GND_INT                      : 16        : gnd    :                   :         :           :                
+RESERVED_INPUT               : 17        :        :                   :         :           :                
+RESERVED_INPUT               : 18        :        :                   :         :           :                
+RESERVED_INPUT               : 19        :        :                   :         :           :                
+RESERVED_INPUT               : 20        :        :                   :         :           :                
+RESERVED_INPUT               : 21        :        :                   :         :           :                
+RESERVED_INPUT               : 22        :        :                   :         :           :                
+RESERVED_INPUT               : 23        :        :                   :         :           :                
+VCC_IO                       : 24        : power  :                   : 5.0V    :           :                
+VCC_INT                      : 25        : power  :                   : 5.0V    :           :                
+RESERVED_INPUT               : 26        :        :                   :         :           :                
+RESERVED_INPUT               : 27        :        :                   :         :           :                
+RESERVED_INPUT               : 28        :        :                   :         :           :                
+RESERVED_INPUT               : 29        :        :                   :         :           :                
+RESERVED_INPUT               : 30        :        :                   :         :           :                
+RESERVED_INPUT               : 31        :        :                   :         :           :                
+RESERVED_INPUT               : 32        :        :                   :         :           :                
+key_k0                       : 33        : input  : TTL               :         :           : Y              
+TMS                          : 34        : input  :                   :         :           :                
+nSTATUS                      : 35        : bidir  :                   :         :           :                
+RESERVED_INPUT               : 36        :        :                   :         :           :                
+RESERVED_INPUT               : 37        :        :                   :         :           :                
+RESERVED_INPUT               : 38        :        :                   :         :           :                
+RESERVED_INPUT               : 39        :        :                   :         :           :                
+GND_IO                       : 40        : gnd    :                   :         :           :                
+RESERVED_INPUT               : 41        :        :                   :         :           :                
+RESERVED_INPUT               : 42        :        :                   :         :           :                
+RESERVED_INPUT               : 43        :        :                   :         :           :                
+RESERVED_INPUT               : 44        :        :                   :         :           :                
+VCC_IO                       : 45        : power  :                   : 5.0V    :           :                
+RESERVED_INPUT               : 46        :        :                   :         :           :                
+RESERVED_INPUT               : 47        :        :                   :         :           :                
+RESERVED_INPUT               : 48        :        :                   :         :           :                
+RESERVED_INPUT               : 49        :        :                   :         :           :                
+GND_IO                       : 50        : gnd    :                   :         :           :                
+RESERVED_INPUT               : 51        :        :                   :         :           :                
+VCC_INT                      : 52        : power  :                   : 5.0V    :           :                
+VCC_INT                      : 53        : power  :                   : 5.0V    :           :                
+GND+                         : 54        :        :                   :         :           :                
+GND+                         : 55        :        :                   :         :           :                
+GND+                         : 56        :        :                   :         :           :                
+GND_INT                      : 57        : gnd    :                   :         :           :                
+GND_INT                      : 58        : gnd    :                   :         :           :                
+RESERVED_INPUT               : 59        :        :                   :         :           :                
+RESERVED_INPUT               : 60        :        :                   :         :           :                
+VCC_IO                       : 61        : power  :                   : 5.0V    :           :                
+RESERVED_INPUT               : 62        :        :                   :         :           :                
+RESERVED_INPUT               : 63        :        :                   :         :           :                
+RESERVED_INPUT               : 64        :        :                   :         :           :                
+RESERVED_INPUT               : 65        :        :                   :         :           :                
+GND_IO                       : 66        : gnd    :                   :         :           :                
+RESERVED_INPUT               : 67        :        :                   :         :           :                
+RESERVED_INPUT               : 68        :        :                   :         :           :                
+RESERVED_INPUT               : 69        :        :                   :         :           :                
+RESERVED_INPUT               : 70        :        :                   :         :           :                
+VCC_IO                       : 71        : power  :                   : 5.0V    :           :                
+switch_a0                    : 72        : input  : TTL               :         :           : Y              
+RESERVED_INPUT               : 73        :        :                   :         :           :                
+nCONFIG                      : 74        : input  :                   :         :           :                
+VCC_INT                      : 75        : power  :                   : 5.0V    :           :                
+MSEL1                        : 76        : input  :                   :         :           :                
+MSEL0                        : 77        : input  :                   :         :           :                
+RESERVED_INPUT               : 78        :        :                   :         :           :                
+RESERVED_INPUT               : 79        :        :                   :         :           :                
+RESERVED_INPUT               : 80        :        :                   :         :           :                
+RESERVED_INPUT               : 81        :        :                   :         :           :                
+RESERVED_INPUT               : 82        :        :                   :         :           :                
+RESERVED_INPUT               : 83        :        :                   :         :           :                
+GND_INT                      : 84        : gnd    :                   :         :           :                
+GND_IO                       : 85        : gnd    :                   :         :           :                
+RESERVED_INPUT               : 86        :        :                   :         :           :                
+RESERVED_INPUT               : 87        :        :                   :         :           :                
+RESERVED_INPUT               : 88        :        :                   :         :           :                
+RESERVED_INPUT               : 89        :        :                   :         :           :                
+RESERVED_INPUT               : 90        :        :                   :         :           :                
+RESERVED_INPUT               : 91        :        :                   :         :           :                
+RESERVED_INPUT               : 92        :        :                   :         :           :                
+VCC_INT                      : 93        : power  :                   : 5.0V    :           :                
+VCC_IO                       : 94        : power  :                   : 5.0V    :           :                
+RESERVED_INPUT               : 95        :        :                   :         :           :                
+RESERVED_INPUT               : 96        :        :                   :         :           :                
+RESERVED_INPUT               : 97        :        :                   :         :           :                
+RESERVED_INPUT               : 98        :        :                   :         :           :                
+RESERVED_INPUT               : 99        :        :                   :         :           :                
+RESERVED_INPUT               : 100       :        :                   :         :           :                
+RESERVED_INPUT               : 101       :        :                   :         :           :                
+RESERVED_INPUT               : 102       :        :                   :         :           :                
+GND_INT                      : 103       : gnd    :                   :         :           :                
+GND_IO                       : 104       : gnd    :                   :         :           :                
+TDI                          : 105       : input  :                   :         :           :                
+nCE                          : 106       : input  :                   :         :           :                
+DCLK                         : 107       : bidir  :                   :         :           :                
+DATA0                        : 108       : input  :                   :         :           :                
+RESERVED_INPUT               : 109       :        :                   :         :           :                
+led_x0                       : 110       : output : TTL               :         :           : Y              
+led_x1                       : 111       : output : TTL               :         :           : Y              
+RESERVED_INPUT               : 112       :        :                   :         :           :                
+RESERVED_INPUT               : 113       :        :                   :         :           :                
+RESERVED_INPUT               : 114       :        :                   :         :           :                
+VCC_IO                       : 115       : power  :                   : 5.0V    :           :                
+RESERVED_INPUT               : 116       :        :                   :         :           :                
+RESERVED_INPUT               : 117       :        :                   :         :           :                
+RESERVED_INPUT               : 118       :        :                   :         :           :                
+RESERVED_INPUT               : 119       :        :                   :         :           :                
+RESERVED_INPUT               : 120       :        :                   :         :           :                
+RESERVED_INPUT               : 121       :        :                   :         :           :                
+RESERVED_INPUT               : 122       :        :                   :         :           :                
+VCC_INT                      : 123       : power  :                   : 5.0V    :           :                
+GND+                         : 124       :        :                   :         :           :                
+GND+                         : 125       :        :                   :         :           :                
+GND+                         : 126       :        :                   :         :           :                
+GND_INT                      : 127       : gnd    :                   :         :           :                
+RESERVED_INPUT               : 128       :        :                   :         :           :                
+GND_IO                       : 129       : gnd    :                   :         :           :                
+RESERVED_INPUT               : 130       :        :                   :         :           :                
+RESERVED_INPUT               : 131       :        :                   :         :           :                
+RESERVED_INPUT               : 132       :        :                   :         :           :                
+RESERVED_INPUT               : 133       :        :                   :         :           :                
+VCC_IO                       : 134       : power  :                   : 5.0V    :           :                
+RESERVED_INPUT               : 135       :        :                   :         :           :                
+RESERVED_INPUT               : 136       :        :                   :         :           :                
+RESERVED_INPUT               : 137       :        :                   :         :           :                
+RESERVED_INPUT               : 138       :        :                   :         :           :                
+GND_IO                       : 139       : gnd    :                   :         :           :                
+RESERVED_INPUT               : 140       :        :                   :         :           :                
+RESERVED_INPUT               : 141       :        :                   :         :           :                
+RESERVED_INPUT               : 142       :        :                   :         :           :                
+RESERVED_INPUT               : 143       :        :                   :         :           :                
+RESERVED_INPUT               : 144       :        :                   :         :           :                

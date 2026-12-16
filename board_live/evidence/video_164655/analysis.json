@@ -1,0 +1,39 @@
+{
+  "source": "C:\\Users\\17412\\Downloads\\VID_20261203_164655.mp4",
+  "sha256": "42fad34de783a0b1e27233f44cdd834ce9789212346b6ffea275352908c7a8cb",
+  "metadata": {
+    "ffmpeg_version": "9.0.2-essentials_build-www.gyan.dev built with gcc 16.2.0 (Rev3, Built by MSYS2 project)",
+    "codec": "hevc",
+    "pix_fmt": "yuv420p10le(tv, bt2020nc/bt2020/arib-std-b67)",
+    "audio_codec": "aac",
+    "fps": 59.78,
+    "source_size": [
+      3840,
+      2160
+    ],
+    "size": [
+      2160,
+      3840
+    ],
+    "rotate": 0,
+    "duration": 3.99
+  },
+  "sample_fps": 20,
+  "candidate_y4_transitions": [],
+  "command": [
+    "C:\\Users\\17412\\Documents\\Codex\\2026-12-03\\fpga-verilog-hdl\\work\\pydeps\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v9.0.2.exe",
+    "-hide_banner",
+    "-loglevel",
+    "error",
+    "-i",
+    "C:\\Users\\17412\\Downloads\\VID_20261203_164655.mp4",
+    "-vf",
+    "fps=20,scale=540:960,transpose=2",
+    "-f",
+    "rawvideo",
+    "-pix_fmt",
+    "rgb24",
+    "pipe:1"
+  ],
+  "decoder_stderr": ""
+}

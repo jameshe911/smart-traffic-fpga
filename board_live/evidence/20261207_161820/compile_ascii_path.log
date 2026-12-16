@@ -1,0 +1,500 @@
+Info: *******************************************************************
+Info: Running Quartus II Shell
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Copyright (C) 1991-2009 Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, Altera MegaCore Function License 
+    Info: Agreement, or other applicable license agreement, including, 
+    Info: without limitation, that your use is for the sole purpose of 
+    Info: programming logic devices manufactured by Altera and sold by 
+    Info: Altera or its authorized distributors.  Please refer to the 
+    Info: applicable agreement for further details.
+    Info: Processing started: Mon Dec 07 16:19:17 2026
+Info: Command: quartus_sh --flow compile traffic_board
+Info: Quartus(args): compile traffic_board
+Info: Project Name = Q:/outputs/traffic_fpga/board_live/traffic_board
+Info: Revision Name = traffic_board
+Info: *******************************************************************
+Info: Running Quartus II Analysis & Synthesis
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Processing started: Mon Dec 07 16:19:19 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off traffic_board -c traffic_board
+Info: Found 1 design units, including 1 entities, in source file traffic_board.v
+    Info: Found entity 1: traffic_board
+Info: Found 1 design units, including 1 entities, in source file ../rtl/traffic_core.v
+    Info: Found entity 1: traffic_core
+Info: Found 1 design units, including 1 entities, in source file ../rtl/input_filter.v
+    Info: Found entity 1: input_filter
+Info: Found 1 design units, including 1 entities, in source file ../rtl/traffic_top.v
+    Info: Found entity 1: traffic_top
+Info: Elaborating entity "traffic_board" for the top level hierarchy
+Info: Elaborating entity "traffic_top" for hierarchy "traffic_top:system_inst"
+Info: Elaborating entity "input_filter" for hierarchy "traffic_top:system_inst|input_filter:filter"
+Info: Elaborating entity "traffic_core" for hierarchy "traffic_top:system_inst|traffic_core:core"
+Info: Inferred 4 megafunctions from design logic
+    Info: Inferred lpm_counter megafunction (LPM_WIDTH=23) from the following logic: "traffic_top:system_inst|second_count[0]~23"
+    Info: Inferred lpm_counter megafunction (LPM_WIDTH=23) from the following logic: "heartbeat[0]~0"
+    Info: Inferred lpm_counter megafunction (LPM_WIDTH=13) from the following logic: "traffic_top:system_inst|input_filter:filter|sample_count[0]~26"
+    Info: Inferred lpm_counter megafunction (LPM_WIDTH=13) from the following logic: "traffic_top:system_inst|scan_count[0]~26"
+Info: Inferred 42 megafunctions from design logic
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add0"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add2"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add25"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add26"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add27"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add28"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add29"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add30"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add31"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add32"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add33"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add34"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add35"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add17"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add18"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add19"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add20"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add21"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add22"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add12"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add13"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add14"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add16"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add15"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add8"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add9"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add10"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|traffic_core:core|Add11"
+    Info: Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "traffic_top:system_inst|Mod0"
+    Info: Inferred divider/modulo megafunction ("lpm_divide") from the following logic: "traffic_top:system_inst|Div0"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|input_filter:filter|Add2"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|input_filter:filter|Add1"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|input_filter:filter|Add6"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|input_filter:filter|Add3"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|input_filter:filter|Add5"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|input_filter:filter|Add4"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|input_filter:filter|Add7"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|input_filter:filter|Add8"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|input_filter:filter|Add9"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|input_filter:filter|Add10"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|input_filter:filter|Add11"
+    Info: Inferred adder/subtractor megafunction ("lpm_add_sub") from the following logic: "traffic_top:system_inst|input_filter:filter|Add12"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|lpm_counter:second_count_rtl_0"
+Info: Instantiated megafunction "traffic_top:system_inst|lpm_counter:second_count_rtl_0" with the following parameter:
+    Info: Parameter "LPM_WIDTH" = "23"
+    Info: Parameter "LPM_DIRECTION" = "UP"
+    Info: Parameter "LPM_TYPE" = "LPM_COUNTER"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|lpm_counter:second_count_rtl_0|alt_counter_f10ke:wysi_counter", which is child of megafunction instantiation "traffic_top:system_inst|lpm_counter:second_count_rtl_0"
+Info: Elaborated megafunction instantiation "lpm_counter:heartbeat_rtl_1"
+Info: Instantiated megafunction "lpm_counter:heartbeat_rtl_1" with the following parameter:
+    Info: Parameter "LPM_WIDTH" = "23"
+    Info: Parameter "LPM_DIRECTION" = "UP"
+    Info: Parameter "LPM_TYPE" = "LPM_COUNTER"
+Info: Elaborated megafunction instantiation "lpm_counter:heartbeat_rtl_1|alt_counter_f10ke:wysi_counter", which is child of megafunction instantiation "lpm_counter:heartbeat_rtl_1"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|input_filter:filter|lpm_counter:sample_count_rtl_2"
+Info: Instantiated megafunction "traffic_top:system_inst|input_filter:filter|lpm_counter:sample_count_rtl_2" with the following parameter:
+    Info: Parameter "LPM_WIDTH" = "13"
+    Info: Parameter "LPM_DIRECTION" = "UP"
+    Info: Parameter "LPM_TYPE" = "LPM_COUNTER"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|input_filter:filter|lpm_counter:sample_count_rtl_2|alt_counter_f10ke:wysi_counter", which is child of megafunction instantiation "traffic_top:system_inst|input_filter:filter|lpm_counter:sample_count_rtl_2"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0"
+Info: Instantiated megafunction "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0" with the following parameter:
+    Info: Parameter "LPM_WIDTH" = "8"
+    Info: Parameter "LPM_DIRECTION" = "ADD"
+    Info: Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info: Parameter "ONE_INPUT_IS_CONSTANT" = "YES"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder", which is child of megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:oflow_node", which is child of megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node", which is child of megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|altshift:result_ext_latency_ffs", which is child of megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|altshift:carry_ext_latency_ffs", which is child of megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add2"
+Info: Instantiated megafunction "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add2" with the following parameter:
+    Info: Parameter "LPM_WIDTH" = "7"
+    Info: Parameter "LPM_DIRECTION" = "ADD"
+    Info: Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info: Parameter "ONE_INPUT_IS_CONSTANT" = "YES"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add2|addcore:adder", which is child of megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add2"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add2|addcore:adder|a_csnbuffer:oflow_node", which is child of megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add2"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add2|addcore:adder|a_csnbuffer:result_node", which is child of megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add2"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add2|altshift:result_ext_latency_ffs", which is child of megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add2"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25"
+Info: Instantiated megafunction "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25" with the following parameter:
+    Info: Parameter "LPM_WIDTH" = "8"
+    Info: Parameter "LPM_DIRECTION" = "ADD"
+    Info: Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info: Parameter "ONE_INPUT_IS_CONSTANT" = "YES"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25|addcore:adder", which is child of megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26"
+Info: Instantiated megafunction "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26" with the following parameter:
+    Info: Parameter "LPM_WIDTH" = "9"
+    Info: Parameter "LPM_DIRECTION" = "ADD"
+    Info: Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info: Parameter "ONE_INPUT_IS_CONSTANT" = "NO"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder", which is child of megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:oflow_node", which is child of megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node", which is child of megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|altshift:result_ext_latency_ffs", which is child of megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add27"
+Info: Instantiated megafunction "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add27" with the following parameter:
+    Info: Parameter "LPM_WIDTH" = "9"
+    Info: Parameter "LPM_DIRECTION" = "ADD"
+    Info: Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info: Parameter "ONE_INPUT_IS_CONSTANT" = "NO"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add28"
+Info: Instantiated megafunction "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add28" with the following parameter:
+    Info: Parameter "LPM_WIDTH" = "9"
+    Info: Parameter "LPM_DIRECTION" = "ADD"
+    Info: Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info: Parameter "ONE_INPUT_IS_CONSTANT" = "NO"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add30"
+Info: Instantiated megafunction "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add30" with the following parameter:
+    Info: Parameter "LPM_WIDTH" = "7"
+    Info: Parameter "LPM_DIRECTION" = "ADD"
+    Info: Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info: Parameter "ONE_INPUT_IS_CONSTANT" = "YES"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add33"
+Info: Instantiated megafunction "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add33" with the following parameter:
+    Info: Parameter "LPM_WIDTH" = "6"
+    Info: Parameter "LPM_DIRECTION" = "ADD"
+    Info: Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info: Parameter "ONE_INPUT_IS_CONSTANT" = "YES"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add33|addcore:adder", which is child of megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add33"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add33|addcore:adder|a_csnbuffer:oflow_node", which is child of megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add33"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add33|addcore:adder|a_csnbuffer:result_node", which is child of megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add33"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add33|altshift:result_ext_latency_ffs", which is child of megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add33"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add35"
+Info: Instantiated megafunction "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add35" with the following parameter:
+    Info: Parameter "LPM_WIDTH" = "7"
+    Info: Parameter "LPM_DIRECTION" = "ADD"
+    Info: Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info: Parameter "ONE_INPUT_IS_CONSTANT" = "YES"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|lpm_divide:Mod0"
+Info: Instantiated megafunction "traffic_top:system_inst|lpm_divide:Mod0" with the following parameter:
+    Info: Parameter "LPM_WIDTHN" = "7"
+    Info: Parameter "LPM_WIDTHD" = "4"
+    Info: Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info: Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info: Found 1 design units, including 1 entities, in source file db/lpm_divide_kpl.tdf
+    Info: Found entity 1: lpm_divide_kpl
+Info: Found 1 design units, including 1 entities, in source file db/sign_div_unsign_6kh.tdf
+    Info: Found entity 1: sign_div_unsign_6kh
+Info: Found 1 design units, including 1 entities, in source file db/alt_u_div_eke.tdf
+    Info: Found entity 1: alt_u_div_eke
+Info: Found 1 design units, including 1 entities, in source file db/add_sub_a9c.tdf
+    Info: Found entity 1: add_sub_a9c
+Info: Found 1 design units, including 1 entities, in source file db/add_sub_b9c.tdf
+    Info: Found entity 1: add_sub_b9c
+Info: Found 1 design units, including 1 entities, in source file db/add_sub_c9c.tdf
+    Info: Found entity 1: add_sub_c9c
+Info: Found 1 design units, including 1 entities, in source file db/add_sub_d9c.tdf
+    Info: Found entity 1: add_sub_d9c
+Info: Found 1 design units, including 1 entities, in source file db/add_sub_e9c.tdf
+    Info: Found entity 1: add_sub_e9c
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|lpm_divide:Div0"
+Info: Instantiated megafunction "traffic_top:system_inst|lpm_divide:Div0" with the following parameter:
+    Info: Parameter "LPM_WIDTHN" = "7"
+    Info: Parameter "LPM_WIDTHD" = "4"
+    Info: Parameter "LPM_NREPRESENTATION" = "UNSIGNED"
+    Info: Parameter "LPM_DREPRESENTATION" = "UNSIGNED"
+Info: Found 1 design units, including 1 entities, in source file db/lpm_divide_h1m.tdf
+    Info: Found entity 1: lpm_divide_h1m
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add2"
+Info: Instantiated megafunction "traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add2" with the following parameter:
+    Info: Parameter "LPM_WIDTH" = "5"
+    Info: Parameter "LPM_DIRECTION" = "ADD"
+    Info: Parameter "LPM_REPRESENTATION" = "UNSIGNED"
+    Info: Parameter "ONE_INPUT_IS_CONSTANT" = "YES"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add2|addcore:adder", which is child of megafunction instantiation "traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add2"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add2|addcore:adder|a_csnbuffer:oflow_node", which is child of megafunction instantiation "traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add2"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add2|addcore:adder|a_csnbuffer:result_node", which is child of megafunction instantiation "traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add2"
+Info: Elaborated megafunction instantiation "traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add2|altshift:result_ext_latency_ffs", which is child of megafunction instantiation "traffic_top:system_inst|input_filter:filter|lpm_add_sub:Add2"
+Warning: Output pins are stuck at VCC or GND
+    Warning (13410): Pin "leds[2]" is stuck at GND
+    Warning (13410): Pin "leds[5]" is stuck at GND
+    Warning (13410): Pin "leds[8]" is stuck at GND
+    Warning (13410): Pin "leds[11]" is stuck at GND
+Info: Registers with preset signals will power-up high
+Warning: Ignored 19 CARRY_SUM primitives
+    Warning: Ignored 1 CARRY_SUM primitives -- cannot place fan-in logic in single logic cell
+        Warning: Can't place logic feeding CARRY_SUM primitive "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[7]" in single logic cell
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25|addcore:adder|a_csnbuffer:result_node|cs_buffer[6]" of type CARRY_SUM
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[6]" of type CARRY_SUM
+    Warning: Ignored 18 CARRY_SUM primitive(s) -- cannot place fan-out logic in single logic cell
+        Warning: Can't place logic fed by CARRY_SUM primitive "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[6]" into a single logic cell
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[7]~3" of type LUT
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[7]~7" of type LUT
+        Warning: Can't place logic fed by CARRY_SUM primitive "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[5]" into a single logic cell
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[6]~43" of type LUT
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[6]~47" of type LUT
+        Warning: Can't place logic fed by CARRY_SUM primitive "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[4]" into a single logic cell
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[5]~11" of type LUT
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[5]~15" of type LUT
+        Warning: Can't place logic fed by CARRY_SUM primitive "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[3]" into a single logic cell
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[4]~19" of type LUT
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[4]~23" of type LUT
+        Warning: Can't place logic fed by CARRY_SUM primitive "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[2]" into a single logic cell
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[3]~27" of type LUT
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[3]~31" of type LUT
+        Warning: Can't place logic fed by CARRY_SUM primitive "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[1]" into a single logic cell
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[2]~35" of type LUT
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[2]~39" of type LUT
+        Warning: Can't place logic fed by CARRY_SUM primitive "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[0]" into a single logic cell
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[1]~50" of type LUT
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[1]~53" of type LUT
+        Warning: Can't place logic fed by CARRY_SUM primitive "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node|cs_buffer[5]" into a single logic cell
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node|cs_buffer[6]~32" of type LUT
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node|cs_buffer[6]~35" of type LUT
+        Warning: Can't place logic fed by CARRY_SUM primitive "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node|cs_buffer[4]" into a single logic cell
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node|cs_buffer[5]~2" of type LUT
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node|cs_buffer[5]~5" of type LUT
+        Warning: Can't place logic fed by CARRY_SUM primitive "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node|cs_buffer[3]" into a single logic cell
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node|cs_buffer[4]~8" of type LUT
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node|cs_buffer[4]~11" of type LUT
+        Warning: Can't place logic fed by CARRY_SUM primitive "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node|cs_buffer[2]" into a single logic cell
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node|cs_buffer[3]~14" of type LUT
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node|cs_buffer[3]~17" of type LUT
+        Warning: Can't place logic fed by CARRY_SUM primitive "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node|cs_buffer[1]" into a single logic cell
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node|cs_buffer[2]~20" of type LUT
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node|cs_buffer[2]~23" of type LUT
+        Warning: Can't place logic fed by CARRY_SUM primitive "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node|cs_buffer[0]" into a single logic cell
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node|cs_buffer[1]~26" of type LUT
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add0|addcore:adder|a_csnbuffer:result_node|cs_buffer[1]~29" of type LUT
+        Warning: Can't place logic fed by CARRY_SUM primitive "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25|addcore:adder|a_csnbuffer:result_node|cs_buffer[6]" into a single logic cell
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[7]~3" of type LUT
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[7]~7" of type LUT
+        Warning: Can't place logic fed by CARRY_SUM primitive "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25|addcore:adder|a_csnbuffer:result_node|cs_buffer[5]" into a single logic cell
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25|addcore:adder|a_csnbuffer:result_node|cs_buffer[6]~20" of type LUT
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25|addcore:adder|a_csnbuffer:result_node|cs_buffer[6]~23" of type LUT
+        Warning: Can't place logic fed by CARRY_SUM primitive "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25|addcore:adder|a_csnbuffer:result_node|cs_buffer[4]" into a single logic cell
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25|addcore:adder|a_csnbuffer:result_node|cs_buffer[5]~2" of type LUT
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25|addcore:adder|a_csnbuffer:result_node|cs_buffer[5]~5" of type LUT
+        Warning: Can't place logic fed by CARRY_SUM primitive "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25|addcore:adder|a_csnbuffer:result_node|cs_buffer[3]" into a single logic cell
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25|addcore:adder|a_csnbuffer:result_node|cs_buffer[4]~8" of type LUT
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25|addcore:adder|a_csnbuffer:result_node|cs_buffer[4]~11" of type LUT
+        Warning: Can't place logic fed by CARRY_SUM primitive "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25|addcore:adder|a_csnbuffer:result_node|cs_buffer[2]" into a single logic cell
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25|addcore:adder|a_csnbuffer:result_node|cs_buffer[3]~14" of type LUT
+            Warning: Node "traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add25|addcore:adder|a_csnbuffer:result_node|cs_buffer[3]~17" of type LUT
+Info: Implemented 1052 device resources after synthesis - the final resource count might be different
+    Info: Implemented 17 input pins
+    Info: Implemented 32 output pins
+    Info: Implemented 1003 logic cells
+Info: Generated suppressed messages file Q:/outputs/traffic_fpga/board_live/build/traffic_board.map.smsg
+Info: Quartus II Analysis & Synthesis was successful. 0 errors, 65 warnings
+    Info: Peak virtual memory: 229 megabytes
+    Info: Processing ended: Mon Dec 07 16:19:24 2026
+    Info: Elapsed time: 00:00:05
+    Info: Total CPU time (on all processors): 00:00:03
+Info: *******************************************************************
+Info: Running Quartus II Fitter
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Processing started: Mon Dec 07 16:19:25 2026
+Info: Command: quartus_fit --read_settings_files=off --write_settings_files=off traffic_board -c traffic_board
+Info: Parallel compilation is enabled and will use 4 of the 20 processors detected
+Info: Selected device EPF10K20TC144-3 for design "traffic_board"
+Info: Fitter is using the Classic Timing Analyzer
+Info: Detected fmax, tsu, tco, and/or tpd requirements -- optimizing circuit to achieve only the specified requirements
+Info: Inserted 7 logic cells in first fitting attempt
+Info: Started fitting attempt 1 on Mon Dec 07 2026 at 16:19:25
+Info: Started fitting attempt 2 on Mon Dec 07 2026 at 16:19:25
+Info: Fitter placement preparation operations beginning
+Info: Fitter placement preparation operations ending: elapsed time is 00:00:01
+Info: Fitter placement operations beginning
+Info: Fitter placement operations ending: elapsed time is 00:00:02
+Info: Fitter routing operations beginning
+Info: Fitter routing operations ending: elapsed time is 00:00:00
+Info: Quartus II Fitter was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 244 megabytes
+    Info: Processing ended: Mon Dec 07 16:19:29 2026
+    Info: Elapsed time: 00:00:04
+    Info: Total CPU time (on all processors): 00:00:04
+Info: *******************************************************************
+Info: Running Quartus II Assembler
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Processing started: Mon Dec 07 16:19:31 2026
+Info: Command: quartus_asm --read_settings_files=off --write_settings_files=off traffic_board -c traffic_board
+Info: Assembler is generating device programming files
+Info: Quartus II Assembler was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 203 megabytes
+    Info: Processing ended: Mon Dec 07 16:19:31 2026
+    Info: Elapsed time: 00:00:00
+    Info: Total CPU time (on all processors): 00:00:01
+Info: *******************************************************************
+Info: Running Quartus II Classic Timing Analyzer
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Processing started: Mon Dec 07 16:19:33 2026
+Info: Command: quartus_tan --read_settings_files=off --write_settings_files=off traffic_board -c traffic_board
+Info: Parallel compilation is enabled and will use 4 of the 20 processors detected
+Info: Started post-fitting delay annotation
+Info: Delay annotation completed successfully
+Warning: Found pins functioning as undefined clocks and/or memory enables
+    Info: Assuming node "clk" is an undefined clock
+Info: Slack time is 45.566 ns for clock "clk" between source register "traffic_top:system_inst|traffic_core:core|stage[0]" and destination register "traffic_top:system_inst|segment_on[3]"
+    Info: Fmax is 8.26 MHz (period= 121.1 ns)
+    Info: + Largest register to register requirement is 164.466 ns
+        Info: + Setup relationship between source and destination is 166.666 ns
+            Info: + Latch edge is 166.666 ns
+                Info: Clock period of Destination clock "clk" is 166.666 ns with  offset of 0.000 ns and duty cycle of 50
+                Info: Multicycle Setup factor for Destination register is 1
+            Info: - Launch edge is 0.000 ns
+                Info: Clock period of Source clock "clk" is 166.666 ns with  offset of 0.000 ns and duty cycle of 50
+                Info: Multicycle Setup factor for Source register is 1
+        Info: + Largest clock skew is 0.000 ns
+            Info: + Shortest clock path from clock "clk" to destination register is 3.900 ns
+                Info: 1: + IC(0.000 ns) + CELL(1.900 ns) = 1.900 ns; Loc. = PIN_55; Fanout = 217; CLK Node = 'clk'
+                Info: 2: + IC(2.000 ns) + CELL(0.000 ns) = 3.900 ns; Loc. = LC8_C13; Fanout = 1; REG Node = 'traffic_top:system_inst|segment_on[3]'
+                Info: Total cell delay = 1.900 ns ( 48.72 % )
+                Info: Total interconnect delay = 2.000 ns ( 51.28 % )
+            Info: - Longest clock path from clock "clk" to source register is 3.900 ns
+                Info: 1: + IC(0.000 ns) + CELL(1.900 ns) = 1.900 ns; Loc. = PIN_55; Fanout = 217; CLK Node = 'clk'
+                Info: 2: + IC(2.000 ns) + CELL(0.000 ns) = 3.900 ns; Loc. = LC1_D19; Fanout = 19; REG Node = 'traffic_top:system_inst|traffic_core:core|stage[0]'
+                Info: Total cell delay = 1.900 ns ( 48.72 % )
+                Info: Total interconnect delay = 2.000 ns ( 51.28 % )
+        Info: - Micro clock to output delay of source is 0.900 ns
+        Info: - Micro setup delay of destination is 1.300 ns
+    Info: - Longest register to register delay is 118.900 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LC1_D19; Fanout = 19; REG Node = 'traffic_top:system_inst|traffic_core:core|stage[0]'
+        Info: 2: + IC(0.600 ns) + CELL(1.900 ns) = 2.500 ns; Loc. = LC3_D19; Fanout = 6; COMB Node = 'traffic_top:system_inst|traffic_core:core|Equal2~0'
+        Info: 3: + IC(1.800 ns) + CELL(1.900 ns) = 6.200 ns; Loc. = LC3_D18; Fanout = 2; COMB Node = 'traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[0]~59'
+        Info: 4: + IC(0.600 ns) + CELL(1.400 ns) = 8.200 ns; Loc. = LC1_D18; Fanout = 2; COMB Node = 'traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[1]~53'
+        Info: 5: + IC(1.700 ns) + CELL(1.400 ns) = 11.300 ns; Loc. = LC3_D17; Fanout = 2; COMB Node = 'traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[2]~39'
+        Info: 6: + IC(0.600 ns) + CELL(1.400 ns) = 13.300 ns; Loc. = LC1_D17; Fanout = 2; COMB Node = 'traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[3]~31'
+        Info: 7: + IC(1.700 ns) + CELL(1.400 ns) = 16.400 ns; Loc. = LC6_D16; Fanout = 2; COMB Node = 'traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[4]~23'
+        Info: 8: + IC(1.800 ns) + CELL(1.400 ns) = 19.600 ns; Loc. = LC2_D13; Fanout = 2; COMB Node = 'traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[5]~15'
+        Info: 9: + IC(0.600 ns) + CELL(1.400 ns) = 21.600 ns; Loc. = LC5_D13; Fanout = 2; COMB Node = 'traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[6]~47'
+        Info: 10: + IC(1.800 ns) + CELL(1.400 ns) = 24.800 ns; Loc. = LC2_D14; Fanout = 12; COMB Node = 'traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add26|addcore:adder|a_csnbuffer:result_node|cs_buffer[7]~3'
+        Info: 11: + IC(3.800 ns) + CELL(1.900 ns) = 30.500 ns; Loc. = LC7_B19; Fanout = 4; COMB Node = 'traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add17|addcore:adder|a_csnbuffer:result_node|cs_buffer[7]'
+        Info: 12: + IC(1.900 ns) + CELL(1.900 ns) = 34.300 ns; Loc. = LC7_B18; Fanout = 4; COMB Node = 'traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add18|addcore:adder|a_csnbuffer:result_node|cs_buffer[7]'
+        Info: 13: + IC(1.800 ns) + CELL(1.900 ns) = 38.000 ns; Loc. = LC7_B17; Fanout = 2; COMB Node = 'traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add19|addcore:adder|a_csnbuffer:result_node|cs_buffer[7]'
+        Info: 14: + IC(1.700 ns) + CELL(1.900 ns) = 41.600 ns; Loc. = LC7_B16; Fanout = 1; COMB Node = 'traffic_top:system_inst|traffic_core:core|lpm_add_sub:Add20|addcore:adder|a_csnbuffer:result_node|cs_buffer[5]'
+        Info: 15: + IC(0.600 ns) + CELL(1.900 ns) = 44.100 ns; Loc. = LC1_B16; Fanout = 1; COMB Node = 'traffic_top:system_inst|traffic_core:core|Mux32~0'
+        Info: 16: + IC(1.800 ns) + CELL(1.900 ns) = 47.800 ns; Loc. = LC8_B13; Fanout = 1; COMB Node = 'traffic_top:system_inst|traffic_core:core|Mux32~1'
+        Info: 17: + IC(0.600 ns) + CELL(0.900 ns) = 49.300 ns; Loc. = LC6_B13; Fanout = 1; COMB Node = 'traffic_top:system_inst|traffic_core:core|LessThan15~11'
+        Info: 18: + IC(0.000 ns) + CELL(1.300 ns) = 50.600 ns; Loc. = LC7_B13; Fanout = 5; COMB Node = 'traffic_top:system_inst|traffic_core:core|LessThan15~7'
+        Info: 19: + IC(2.600 ns) + CELL(1.900 ns) = 55.100 ns; Loc. = LC3_C13; Fanout = 3; COMB Node = 'traffic_top:system_inst|traffic_core:core|countdown[16]~63'
+        Info: 20: + IC(0.600 ns) + CELL(1.900 ns) = 57.600 ns; Loc. = LC5_C13; Fanout = 2; COMB Node = 'traffic_top:system_inst|traffic_core:core|countdown[18]~64'
+        Info: 21: + IC(1.800 ns) + CELL(1.900 ns) = 61.300 ns; Loc. = LC1_C14; Fanout = 3; COMB Node = 'traffic_top:system_inst|traffic_core:core|countdown[18]~65'
+        Info: 22: + IC(1.800 ns) + CELL(1.900 ns) = 65.000 ns; Loc. = LC6_C13; Fanout = 1; COMB Node = 'traffic_top:system_inst|Mux4~12'
+        Info: 23: + IC(0.600 ns) + CELL(1.900 ns) = 67.500 ns; Loc. = LC1_C13; Fanout = 1; COMB Node = 'traffic_top:system_inst|Mux4~13'
+        Info: 24: + IC(2.400 ns) + CELL(1.900 ns) = 71.800 ns; Loc. = LC1_C7; Fanout = 1; COMB Node = 'traffic_top:system_inst|Mux4~14'
+        Info: 25: + IC(0.600 ns) + CELL(1.900 ns) = 74.300 ns; Loc. = LC3_C7; Fanout = 1; COMB Node = 'traffic_top:system_inst|Mux4~15'
+        Info: 26: + IC(0.600 ns) + CELL(1.900 ns) = 76.800 ns; Loc. = LC2_C7; Fanout = 6; COMB Node = 'traffic_top:system_inst|Mux4~16'
+        Info: 27: + IC(0.600 ns) + CELL(0.900 ns) = 78.300 ns; Loc. = LC4_C7; Fanout = 2; COMB Node = 'traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_d9c:add_sub_3|add_sub_cella[1]~COUT'
+        Info: 28: + IC(0.000 ns) + CELL(0.200 ns) = 78.500 ns; Loc. = LC5_C7; Fanout = 2; COMB Node = 'traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_d9c:add_sub_3|add_sub_cella[2]~COUT'
+        Info: 29: + IC(0.000 ns) + CELL(0.200 ns) = 78.700 ns; Loc. = LC6_C7; Fanout = 2; COMB Node = 'traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_d9c:add_sub_3|add_sub_cella[3]~COUT'
+        Info: 30: + IC(0.000 ns) + CELL(1.100 ns) = 79.800 ns; Loc. = LC7_C7; Fanout = 8; COMB Node = 'traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_d9c:add_sub_3|add_sub_cella[3]~32'
+        Info: 31: + IC(2.000 ns) + CELL(1.900 ns) = 83.700 ns; Loc. = LC8_C6; Fanout = 2; COMB Node = 'traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|StageOut[16]~85'
+        Info: 32: + IC(1.800 ns) + CELL(0.900 ns) = 86.400 ns; Loc. = LC1_C9; Fanout = 2; COMB Node = 'traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_4|add_sub_cella[2]~COUT'
+        Info: 33: + IC(0.000 ns) + CELL(0.200 ns) = 86.600 ns; Loc. = LC2_C9; Fanout = 1; COMB Node = 'traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_4|add_sub_cella[3]~COUT'
+        Info: 34: + IC(0.000 ns) + CELL(0.200 ns) = 86.800 ns; Loc. = LC3_C9; Fanout = 2; COMB Node = 'traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_4|add_sub_cella[4]~COUT'
+        Info: 35: + IC(0.000 ns) + CELL(1.100 ns) = 87.900 ns; Loc. = LC4_C9; Fanout = 8; COMB Node = 'traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_4|add_sub_cella[4]~44'
+        Info: 36: + IC(2.000 ns) + CELL(1.900 ns) = 91.800 ns; Loc. = LC3_C8; Fanout = 2; COMB Node = 'traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|StageOut[21]~84'
+        Info: 37: + IC(1.800 ns) + CELL(0.900 ns) = 94.500 ns; Loc. = LC6_C9; Fanout = 2; COMB Node = 'traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_5|add_sub_cella[2]~COUT'
+        Info: 38: + IC(0.000 ns) + CELL(0.200 ns) = 94.700 ns; Loc. = LC7_C9; Fanout = 1; COMB Node = 'traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_5|add_sub_cella[3]~COUT'
+        Info: 39: + IC(0.000 ns) + CELL(0.200 ns) = 94.900 ns; Loc. = LC8_C9; Fanout = 2; COMB Node = 'traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_5|add_sub_cella[4]~COUT'
+        Info: 40: + IC(0.500 ns) + CELL(1.100 ns) = 96.500 ns; Loc. = LC1_C11; Fanout = 6; COMB Node = 'traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_5|add_sub_cella[4]~44'
+        Info: 41: + IC(2.000 ns) + CELL(1.900 ns) = 100.400 ns; Loc. = LC3_C10; Fanout = 3; COMB Node = 'traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|StageOut[26]~71'
+        Info: 42: + IC(1.800 ns) + CELL(0.900 ns) = 103.100 ns; Loc. = LC3_C11; Fanout = 2; COMB Node = 'traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_6|add_sub_cella[2]~COUT'
+        Info: 43: + IC(0.000 ns) + CELL(0.200 ns) = 103.300 ns; Loc. = LC4_C11; Fanout = 1; COMB Node = 'traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_6|add_sub_cella[3]~COUT'
+        Info: 44: + IC(0.000 ns) + CELL(0.200 ns) = 103.500 ns; Loc. = LC5_C11; Fanout = 1; COMB Node = 'traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_6|add_sub_cella[4]~COUT'
+        Info: 45: + IC(0.000 ns) + CELL(1.100 ns) = 104.600 ns; Loc. = LC6_C11; Fanout = 5; COMB Node = 'traffic_top:system_inst|lpm_divide:Mod0|lpm_divide_kpl:auto_generated|sign_div_unsign_6kh:divider|alt_u_div_eke:divider|add_sub_e9c:add_sub_6|add_sub_cella[4]~44'
+        Info: 46: + IC(1.800 ns) + CELL(1.400 ns) = 107.800 ns; Loc. = LC8_C12; Fanout = 1; COMB Node = 'traffic_top:system_inst|decimal[0]~0'
+        Info: 47: + IC(2.500 ns) + CELL(1.900 ns) = 112.200 ns; Loc. = LC6_C19; Fanout = 7; COMB Node = 'traffic_top:system_inst|decimal[0]~1'
+        Info: 48: + IC(2.100 ns) + CELL(1.900 ns) = 116.200 ns; Loc. = LC6_C21; Fanout = 1; COMB Node = 'traffic_top:system_inst|WideOr3~0'
+        Info: 49: + IC(1.800 ns) + CELL(0.900 ns) = 118.900 ns; Loc. = LC8_C13; Fanout = 1; REG Node = 'traffic_top:system_inst|segment_on[3]'
+        Info: Total cell delay = 63.800 ns ( 53.66 % )
+        Info: Total interconnect delay = 55.100 ns ( 46.34 % )
+Info: Minimum slack time is 1.0 ns for clock "clk" between source register "traffic_top:system_inst|input_filter:filter|lpm_counter:sample_count_rtl_2|alt_counter_f10ke:wysi_counter|counter_cell[5]" and destination register "traffic_top:system_inst|input_filter:filter|lpm_counter:sample_count_rtl_2|alt_counter_f10ke:wysi_counter|counter_cell[5]"
+    Info: + Shortest register to register delay is 1.500 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LC8_F7; Fanout = 3; REG Node = 'traffic_top:system_inst|input_filter:filter|lpm_counter:sample_count_rtl_2|alt_counter_f10ke:wysi_counter|counter_cell[5]'
+        Info: 2: + IC(0.000 ns) + CELL(1.500 ns) = 1.500 ns; Loc. = LC8_F7; Fanout = 3; REG Node = 'traffic_top:system_inst|input_filter:filter|lpm_counter:sample_count_rtl_2|alt_counter_f10ke:wysi_counter|counter_cell[5]'
+        Info: Total cell delay = 1.500 ns ( 100.00 % )
+    Info: - Smallest register to register requirement is 0.500 ns
+        Info: + Hold relationship between source and destination is 0.000 ns
+            Info: + Latch edge is 0.000 ns
+                Info: Clock period of Destination clock "clk" is 166.666 ns with  offset of 0.000 ns and duty cycle of 50
+                Info: Multicycle Setup factor for Destination register is 1
+                Info: Multicycle Hold factor for Destination register is 1
+            Info: - Launch edge is 0.000 ns
+                Info: Clock period of Source clock "clk" is 166.666 ns with  offset of 0.000 ns and duty cycle of 50
+                Info: Multicycle Setup factor for Source register is 1
+                Info: Multicycle Hold factor for Source register is 1
+        Info: + Smallest clock skew is 0.000 ns
+            Info: + Longest clock path from clock "clk" to destination register is 3.900 ns
+                Info: 1: + IC(0.000 ns) + CELL(1.900 ns) = 1.900 ns; Loc. = PIN_55; Fanout = 217; CLK Node = 'clk'
+                Info: 2: + IC(2.000 ns) + CELL(0.000 ns) = 3.900 ns; Loc. = LC8_F7; Fanout = 3; REG Node = 'traffic_top:system_inst|input_filter:filter|lpm_counter:sample_count_rtl_2|alt_counter_f10ke:wysi_counter|counter_cell[5]'
+                Info: Total cell delay = 1.900 ns ( 48.72 % )
+                Info: Total interconnect delay = 2.000 ns ( 51.28 % )
+            Info: - Shortest clock path from clock "clk" to source register is 3.900 ns
+                Info: 1: + IC(0.000 ns) + CELL(1.900 ns) = 1.900 ns; Loc. = PIN_55; Fanout = 217; CLK Node = 'clk'
+                Info: 2: + IC(2.000 ns) + CELL(0.000 ns) = 3.900 ns; Loc. = LC8_F7; Fanout = 3; REG Node = 'traffic_top:system_inst|input_filter:filter|lpm_counter:sample_count_rtl_2|alt_counter_f10ke:wysi_counter|counter_cell[5]'
+                Info: Total cell delay = 1.900 ns ( 48.72 % )
+                Info: Total interconnect delay = 2.000 ns ( 51.28 % )
+        Info: - Micro clock to output delay of source is 0.900 ns
+        Info: + Micro hold delay of destination is 1.400 ns
+Info: tsu for register "traffic_top:system_inst|input_filter:filter|sync1[10]" (data pin = "demand_switches[6]", clock pin = "clk") is 6.700 ns
+    Info: + Longest pin to register delay is 9.300 ns
+        Info: 1: + IC(0.000 ns) + CELL(3.100 ns) = 3.100 ns; Loc. = PIN_82; Fanout = 1; PIN Node = 'demand_switches[6]'
+        Info: 2: + IC(5.300 ns) + CELL(0.900 ns) = 9.300 ns; Loc. = LC4_F15; Fanout = 1; REG Node = 'traffic_top:system_inst|input_filter:filter|sync1[10]'
+        Info: Total cell delay = 4.000 ns ( 43.01 % )
+        Info: Total interconnect delay = 5.300 ns ( 56.99 % )
+    Info: + Micro setup delay of destination is 1.300 ns
+    Info: - Shortest clock path from clock "clk" to destination register is 3.900 ns
+        Info: 1: + IC(0.000 ns) + CELL(1.900 ns) = 1.900 ns; Loc. = PIN_55; Fanout = 217; CLK Node = 'clk'
+        Info: 2: + IC(2.000 ns) + CELL(0.000 ns) = 3.900 ns; Loc. = LC4_F15; Fanout = 1; REG Node = 'traffic_top:system_inst|input_filter:filter|sync1[10]'
+        Info: Total cell delay = 1.900 ns ( 48.72 % )
+        Info: Total interconnect delay = 2.000 ns ( 51.28 % )
+Info: tco from clock "clk" to destination pin "leds[10]" through register "traffic_top:system_inst|lpm_counter:second_count_rtl_0|alt_counter_f10ke:wysi_counter|counter_cell[13]" is 32.400 ns
+    Info: + Longest clock path from clock "clk" to source register is 3.900 ns
+        Info: 1: + IC(0.000 ns) + CELL(1.900 ns) = 1.900 ns; Loc. = PIN_55; Fanout = 217; CLK Node = 'clk'
+        Info: 2: + IC(2.000 ns) + CELL(0.000 ns) = 3.900 ns; Loc. = LC7_D7; Fanout = 4; REG Node = 'traffic_top:system_inst|lpm_counter:second_count_rtl_0|alt_counter_f10ke:wysi_counter|counter_cell[13]'
+        Info: Total cell delay = 1.900 ns ( 48.72 % )
+        Info: Total interconnect delay = 2.000 ns ( 51.28 % )
+    Info: + Micro clock to output delay of source is 0.900 ns
+    Info: + Longest register to pin delay is 27.600 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LC7_D7; Fanout = 4; REG Node = 'traffic_top:system_inst|lpm_counter:second_count_rtl_0|alt_counter_f10ke:wysi_counter|counter_cell[13]'
+        Info: 2: + IC(1.800 ns) + CELL(1.900 ns) = 3.700 ns; Loc. = LC5_D6; Fanout = 2; COMB Node = 'traffic_top:system_inst|Equal0~0'
+        Info: 3: + IC(0.600 ns) + CELL(1.900 ns) = 6.200 ns; Loc. = LC8_D6; Fanout = 1; COMB Node = 'traffic_top:system_inst|LessThan0~1'
+        Info: 4: + IC(0.600 ns) + CELL(1.900 ns) = 8.700 ns; Loc. = LC6_D6; Fanout = 1; COMB Node = 'traffic_top:system_inst|LessThan0~2'
+        Info: 5: + IC(2.600 ns) + CELL(1.900 ns) = 13.200 ns; Loc. = LC2_D19; Fanout = 1; COMB Node = 'traffic_top:system_inst|LessThan0~3'
+        Info: 6: + IC(0.600 ns) + CELL(1.900 ns) = 15.700 ns; Loc. = LC7_D19; Fanout = 8; COMB Node = 'traffic_top:system_inst|leds[0]~0'
+        Info: 7: + IC(2.900 ns) + CELL(1.900 ns) = 20.500 ns; Loc. = LC2_D1; Fanout = 1; COMB Node = 'traffic_top:system_inst|leds[4]~13'
+        Info: 8: + IC(3.200 ns) + CELL(3.900 ns) = 27.600 ns; Loc. = PIN_98; Fanout = 0; PIN Node = 'leds[10]'
+        Info: Total cell delay = 15.300 ns ( 55.43 % )
+        Info: Total interconnect delay = 12.300 ns ( 44.57 % )
+Info: Longest tpd from source pin "display_enable" to destination pin "digit_select[2]" is 17.500 ns
+    Info: 1: + IC(0.000 ns) + CELL(3.100 ns) = 3.100 ns; Loc. = PIN_67; Fanout = 1; PIN Node = 'display_enable'
+    Info: 2: + IC(3.400 ns) + CELL(1.400 ns) = 7.900 ns; Loc. = LC1_F19; Fanout = 16; COMB Node = 'display_enable~2'
+    Info: 3: + IC(4.600 ns) + CELL(5.000 ns) = 17.500 ns; Loc. = PIN_121; Fanout = 0; PIN Node = 'digit_select[2]'
+    Info: Total cell delay = 9.500 ns ( 54.29 % )
+    Info: Total interconnect delay = 8.000 ns ( 45.71 % )
+Info: th for register "traffic_top:system_inst|input_filter:filter|sync1[8]" (data pin = "demand_switches[4]", clock pin = "clk") is -1.100 ns
+    Info: + Longest clock path from clock "clk" to destination register is 3.900 ns
+        Info: 1: + IC(0.000 ns) + CELL(1.900 ns) = 1.900 ns; Loc. = PIN_55; Fanout = 217; CLK Node = 'clk'
+        Info: 2: + IC(2.000 ns) + CELL(0.000 ns) = 3.900 ns; Loc. = LC5_F3; Fanout = 1; REG Node = 'traffic_top:system_inst|input_filter:filter|sync1[8]'
+        Info: Total cell delay = 1.900 ns ( 48.72 % )
+        Info: Total interconnect delay = 2.000 ns ( 51.28 % )
+    Info: + Micro hold delay of destination is 1.400 ns
+    Info: - Shortest pin to register delay is 6.400 ns
+        Info: 1: + IC(0.000 ns) + CELL(3.100 ns) = 3.100 ns; Loc. = PIN_80; Fanout = 1; PIN Node = 'demand_switches[4]'
+        Info: 2: + IC(2.400 ns) + CELL(0.900 ns) = 6.400 ns; Loc. = LC5_F3; Fanout = 1; REG Node = 'traffic_top:system_inst|input_filter:filter|sync1[8]'
+        Info: Total cell delay = 4.000 ns ( 62.50 % )
+        Info: Total interconnect delay = 2.400 ns ( 37.50 % )
+Info: All timing requirements were met for slow timing model timing analysis. See Report window for more details.
+Info: Quartus II Classic Timing Analyzer was successful. 0 errors, 1 warning
+    Info: Peak virtual memory: 187 megabytes
+    Info: Processing ended: Mon Dec 07 16:19:33 2026
+    Info: Elapsed time: 00:00:00
+    Info: Total CPU time (on all processors): 00:00:00
+Info: Quartus II Full Compilation was successful. 0 errors, 66 warnings
+Info: Evaluation of Tcl script e:/quartus/common/tcl/internal/qsh_flow.tcl was successful
+Info: Quartus II Shell was successful. 0 errors, 66 warnings
+    Info: Peak virtual memory: 114 megabytes
+    Info: Processing ended: Mon Dec 07 16:19:34 2026
+    Info: Elapsed time: 00:00:17
+    Info: Total CPU time (on all processors): 00:00:00

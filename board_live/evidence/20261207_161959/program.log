@@ -1,0 +1,30 @@
+Info: *******************************************************************
+Info: Running Quartus II Programmer
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Copyright (C) 1991-2009 Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, Altera MegaCore Function License 
+    Info: Agreement, or other applicable license agreement, including, 
+    Info: without limitation, that your use is for the sole purpose of 
+    Info: programming logic devices manufactured by Altera and sold by 
+    Info: Altera or its authorized distributors.  Please refer to the 
+    Info: applicable agreement for further details.
+    Info: Processing started: Mon Dec 07 16:20:12 2026
+Info: Command: quartus_pgm -c USB-Blaster -m JTAG -o p;build/traffic_board.sof
+Info: Using programming cable "USB-Blaster [USB-0]"
+Info: Started Programmer operation at Mon Dec 07 16:20:13 2026
+Info: Configuring device index 1
+Info: Device 1 contains JTAG ID code 0x010200DD
+Info: Configuration succeeded -- 1 device(s) configured
+Info: Successfully performed operation(s)
+Info: Ended Programmer operation at Mon Dec 07 16:20:14 2026
+Info: Quartus II Programmer was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 98 megabytes
+    Info: Processing ended: Mon Dec 07 16:20:14 2026
+    Info: Elapsed time: 00:00:02
+    Info: Total CPU time (on all processors): 00:00:00
