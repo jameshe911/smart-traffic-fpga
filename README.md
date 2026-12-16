@@ -62,6 +62,7 @@ flowchart LR
 ├── board_live/     # EPF10K20TC144-3 实板工程（49 个显式管脚）
 ├── evidence/       # 精选证据：波形对比图、CSV 轨迹、实板验证拼板
 ├── docs/           # 设计说明 DESIGN.md 与 README 视觉资源
+├── archive/        # 归档：原始验证日志、波形、报告与板卡诊断工程
 ├── LICENSE
 └── README.md
 ```
@@ -137,6 +138,7 @@ python scripts/run_verify.py --quartus-bin E:/quartus/bin --distro Ubuntu-24.04
 ## 📚 文档
 
 - [docs/DESIGN.md](docs/DESIGN.md) —— 模块接口、状态机、配时与仲裁决策、复位/同步策略、验证方法与设计权衡。
+- [archive/](archive/) —— 原始验证运行记录、历史报告与板卡诊断工程（保留备查，不参与主流程）。
 
 ## ⚠️ 已知限制
 
