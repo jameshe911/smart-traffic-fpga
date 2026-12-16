@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="SmartTraffic-FPGA banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070d18"/>
+      <stop offset="0.55" stop-color="#0d1a30"/>
+      <stop offset="1" stop-color="#07161d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="0.5" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <radialGradient id="glowGreen" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#34d399" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRed" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f87171" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#f87171" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowAmber" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="320" rx="22" fill="url(#bg)"/>
+  <rect width="1280" height="320" rx="22" fill="url(#grid)" opacity="0.35"/>
+
+  <!-- circuit traces -->
+  <g fill="none" stroke="#1f3a5f" stroke-width="2" opacity="0.9">
+    <path d="M300 272 H520 L560 232 H720"/>
+    <path d="M760 272 H980 L1020 232 H1180"/>
+    <path d="M880 72 H1010 L1050 112 H1210"/>
+    <path d="M700 48 H830 L870 88 H960"/>
+  </g>
+  <g fill="#38bdf8">
+    <circle cx="520" cy="272" r="4"/><circle cx="720" cy="232" r="4"/>
+    <circle cx="980" cy="272" r="4"/><circle cx="1180" cy="232" r="4"/>
+    <circle cx="1010" cy="72" r="4"/><circle cx="1210" cy="112" r="4"/>
+    <circle cx="830" cy="48" r="4"/><circle cx="960" cy="88" r="4"/>
+  </g>
+
+  <!-- traffic light -->
+  <ellipse cx="168" cy="156" rx="128" ry="150" fill="url(#glowGreen)" opacity="0.65"/>
+  <rect x="110" y="40" width="116" height="240" rx="30" fill="#0b1324" stroke="#26364f" stroke-width="3"/>
+  <rect x="124" y="54" width="88" height="212" rx="22" fill="#050a14" stroke="#16233a" stroke-width="2"/>
+  <circle cx="168" cy="96" r="28" fill="#3b0d12"/>
+  <circle cx="168" cy="98" r="24" fill="#ef4444" opacity="0.28"/>
+  <circle cx="168" cy="160" r="28" fill="#3a2a06"/>
+  <circle cx="168" cy="162" r="24" fill="#f59e0b" opacity="0.28"/>
+  <circle cx="168" cy="224" r="30" fill="url(#glowGreen)"/>
+  <circle cx="168" cy="224" r="23" fill="#34d399"/>
+  <circle cx="160" cy="215" r="7" fill="#a7f3d0" opacity="0.8"/>
+
+  <!-- title -->
+  <text x="290" y="136" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="66" font-weight="800" fill="#f8fafc" letter-spacing="0.5">SmartTraffic-FPGA</text>
+  <rect x="292" y="154" width="230" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="292" y="202" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#93c5fd">Four-Phase Adaptive Traffic Signal Controller</text>
+  <text x="292" y="242" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" fill="#94a3b8">Verilog-2001  ·  Altera FLEX 10K  ·  Verified: RTL → Quartus → Board</text>
+  <text x="292" y="286" font-family="Consolas, Menlo, monospace" font-size="15" fill="#64748b">clk + tick_s (clock enable)  ·  4-phase FSM  ·  demand-aware plan  ·  bounded arbitration</text>
+</svg>

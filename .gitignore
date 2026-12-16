@@ -1,8 +1,31 @@
 # Python
 __pycache__/
 *.pyc
+*.pyo
 
 # OS / Editor
 .DS_Store
 Thumbs.db
 *.swp
+.vscode/
+
+# Simulation / synthesis outputs
+build/
+build_top/
+*.vvp
+*.vcd
+*.vwf
+*.sof
+*.pof
+*.rpt
+*.summary
+*.smsg
+*.qmsg
+*.done
+
+# Quartus generated
+db/
+incremental_db/
+*.qws
+*.bkp
+*.bak
