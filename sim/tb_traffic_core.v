@@ -53,6 +53,8 @@ module tb_traffic_core;
         end
     endtask
 
+    integer trace;
+
     task step;
         begin
             @(negedge clk); tick_s = 1;
@@ -88,7 +90,6 @@ module tb_traffic_core;
         end
     endtask
 
-    integer trace;
     initial begin
         trace = $fopen("traffic_trace.csv", "w");
         $fdisplay(trace, "tick,movement,stage,remaining,green,yellow,urgent,c0,c1,c2,c3,valid,pending,schedule_valid");
