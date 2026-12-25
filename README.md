@@ -14,6 +14,8 @@
 [![Quartus II 9.0](https://img.shields.io/badge/Quartus%20II-9.0-E46F00?style=for-the-badge)](quartus/)
 [![RTL assertion checks](https://img.shields.io/badge/RTL%20assertion%20checks-20%2C099%20passed-16a34a?style=for-the-badge)](#-结果展示)
 [![Quartus functional sim](https://img.shields.io/badge/Quartus%20functional%20sim-88%2C272%20checks-16a34a?style=for-the-badge)](#-结果展示)
+[![GitHub Actions CI](https://github.com/jameshe911/smart-traffic-fpga/actions/workflows/ci.yml/badge.svg)](https://github.com/jameshe911/smart-traffic-fpga/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/jameshe911/smart-traffic-fpga?style=flat)](https://github.com/jameshe911/smart-traffic-fpga/releases)
 
 </div>
 
@@ -27,6 +29,45 @@
 - **不提供虚假精度的倒计时** —— 4 路 7-bit 倒计时由已提交计划推导（含绿灯、黄灯、全红）；紧急抢占或跨周期动态计划尚未提交时，`countdown_valid` 拉低，数码管显示 `--`。
 - **可综合的工程化 RTL** —— 单时钟 + `tick_s` 时钟使能（不造分频时钟）；输入两级同步 + 稳定计数消抖；异步置位、同步释放复位；显式位宽与可配置参数。
 - **八位数码管动态扫描** —— 段码译码 + 位选扫描，切位消隐降低重影；左转视图以小数点标识；段码/位选/按键/LED 有效电平均可参数化。
+
+## 🎬 场景视角：这套控制器在路口里做什么？
+
+把抽象参数放回真实路口，更能看出这套 RTL 和“四个灯轮流闪”的课程小实验之间的区别——**下面每一个行为都对应 `rtl/traffic_core.v` 里的具体分支，且已被自动化测试覆盖**：
+
+### 🚑 场景一：救护车连闯两单，也不能让社会车辆“饿死”
+
+深夜救护车疾驰而来。简单粗暴的“紧急优先”遇到按键就直接切绿灯，或者反过来，救护车一辆接一辆把正常车流彻底堵死。本设计的解法是**有界紧急仲裁**：
+
+1. **先守最短绿灯底线**：当前普通绿灯若未满 3 s（`MIN_GREEN`）不“急刹”，满 3 s 后才允许提前切入黄灯；
+2. **安全清空再发放路权**：完整走完 3 s 黄灯 + 1 s 全红清空后，才给紧急方向 8 s 绿灯（南北请求映射 `movement=0`，东西请求映射 `movement=2`）；两个方向同时求助时通过 `last_grant` 轮流交替；
+3. **数学上限锁死饥饿风险**：`urgent_run` 计数器限制**最多连续 2 次紧急放行**后强制安排普通相位，把正常交通的最长等待边界焊死在逻辑里。
+
+### 🌆 场景二：早晚高峰的潮汐车流 —— 像“发布时刻表”一样改配时
+
+四个相位（南北直行、南北左转、东西直行、东西左转）各自带 0～3 级的需求档位，绿灯时长按 `clamp(基础 + 2 s × 等级, 3 s, 18 s)` 计算（直行基础 12 s、左转基础 6 s）。它不像普通控制器那样拨一下开关立刻跳秒，而是像公交系统发布运行图：**一整套四相位配时计划只在普通周期回到相位 0 的边界统一提交**。中途改需求等级，当前周期稳稳跑完既定计划。
+
+### 🤝 场景三：倒计时宁可显示 `--`，也不给驾驶人假数字
+
+在普通周期里，控制器能基于已提交的计划精确推算四个方向下一次绿灯前的等待时间（测试里用独立的 52 秒日历表逐秒核对）。但紧急车辆一旦插队，后续排队的等待时间就被打乱了——此时 `schedule_valid` / `countdown_valid` 主动失效，让受影响的数码管显示 **`--`**。在工程伦理上，**承认“当前不可精确预测”远比显示一个错误秒数安全**。
+
+### 核心状态与配时流程（对照 `traffic_core.v`）
+
+```mermaid
+flowchart TD
+    RST["rst=1 复位"] --> AR["stage=R 全红 1s（初始清空）"]
+    AR -->|tick_s| NG["普通相位绿灯 G<br/>movement = normal_next<br/>时长来自已提交 plan"]
+    NG --> C{"tick_s 且满足以下任一？<br/>remaining==1<br/>或 非紧急中且收到请求且已满最短绿"}
+    C -->|否，递减计时| NG
+    C -->|是| Y["stage=Y 黄灯 3s"]
+    Y -->|tick_s 数到1| R["stage=R 全红 1s 安全清空"]
+    R -->|tick_s 调度判断| EM{"有挂起紧急请求<br/>且 urgent_run < 2 ？"}
+    EM -->|是：发放紧急绿灯| EG["紧急绿灯 G 8s<br/>南北 movement=0 或 东西 movement=2<br/>双向请求交替，urgent_run+1"]
+    EG --> Y
+    EM -->|否：urgent_run 归零| PLAN["回到 normal_next 普通相位<br/>若 normal_next==0：统一提交新一轮配时计划"]
+    PLAN --> NG
+```
+
+---
 
 ## 🏗️ 系统架构
 
@@ -57,7 +98,8 @@ flowchart LR
 .
 ├── rtl/            # 可综合 RTL：traffic_core.v · traffic_top.v · input_filter.v
 ├── sim/            # 自动断言 testbench：tb_traffic_core.v · tb_traffic_top.v
-├── scripts/        # 仿真、Quartus 功能仿真比对与证据绘图脚本
+├── scripts/        # 仿真（.sh/.bat）、Quartus 功能仿真比对与证据绘图脚本
+├── .github/workflows/ci.yml  # GitHub Actions 自动 RTL 回归（push/PR 触发）
 ├── quartus/        # Quartus II 9.0 逻辑验证工程（traffic_core / traffic_top）
 ├── board_live/     # EPF10K20TC144-3 实板工程（49 个显式管脚）
 ├── evidence/       # 精选证据：波形对比图、CSV 轨迹、实板验证拼板
@@ -112,16 +154,25 @@ python scripts/run_verify.py --quartus-bin E:/quartus/bin --distro Ubuntu-24.04
 
 | 依赖 | 版本 / 说明 |
 | --- | --- |
-| Icarus Verilog | 12（仅 RTL 仿真时需要） |
+| Icarus Verilog | 12 或更新版本（已在 **Icarus 13.0** 实测通过；仅 RTL 仿真时需要） |
 | Quartus II | 9.0 Build 132（综合、功能仿真、烧录） |
 | Python | 3（`vcdvcd==2.6.0`、`matplotlib==3.11.2`） |
 | WSL Ubuntu | 仅 `scripts/run_verify.py` 在 Windows 上驱动 RTL 仿真时需要 |
 | 开发板 | Altera EDA-I，EPF10K20TC144-3，USB-Blaster |
 
 ```bash
-# 仅 RTL 仿真（Icarus Verilog 已在 PATH 中）
+# 方式 A：Linux / macOS / Git Bash —— 仅 RTL 自检仿真（Icarus Verilog 在 PATH 中即可，无需 WSL / Quartus）
 sh scripts/run_sim.sh
 ```
+
+```bat
+:: 方式 B：Windows CMD 原生运行（无需 WSL；Icarus Verilog 的 bin 目录已加入 PATH）
+scripts\run_sim.bat
+```
+
+运行成功会打印核心 `ALL PASS checks=17911`、外围 `ALL PASS top checks=2188`（合计 **20,099** 次断言）。每次 `push` 与 `pull_request` 也会自动触发 GitHub Actions CI 跑同一套 `sh scripts/run_sim.sh` 回归。
+
+> **跨平台可移植性说明**：为兼容新版 Icarus Verilog（13.0）对 task 内变量声明顺序的检查，我们将 `tb_traffic_core.v` 中的文件句柄声明 `integer trace;` 前移至声明区（纯声明位置调整，不改变任何测试逻辑与激励顺序）。同时补充了 Windows 原生 `run_sim.bat` 脚本。
 
 ```powershell
 # 完整验证链路（Windows + WSL + Quartus II 9.0）
